@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-23 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20260702-spell-hint-password-markremove">
+</head>
+<body>
+
+<main class="shell" data-study-date="2026-11-23" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../index.html">All days</a>
+    <a href="index.html">This day</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-11-23</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-11-23", "questions": [{"target": "티셔츠", "meaning_ja": "彼は新しい「Tシャツ」を一枚買いました。", "sentence": "그는 새 ____를 한 장 샀어요.", "answer": "그는 새 티셔츠를 한 장 샀어요."}, {"target": "바지", "meaning_ja": "この「ズボン」は彼女にとても似合います。", "sentence": "이 ____는 그녀에게 아주 잘 어울려요.", "answer": "이 바지는 그녀에게 아주 잘 어울려요."}, {"target": "치마", "meaning_ja": "彼女は赤い「スカート」をはいて出かけました。", "sentence": "그녀는 빨간 ____를 입고 나갔어요.", "answer": "그녀는 빨간 치마를 입고 나갔어요."}, {"target": "모자", "meaning_ja": "彼は外に出る前にいつも「帽子」をかぶります。", "sentence": "그는 나가기 전에 항상 ____를 써요.", "answer": "그는 나가기 전에 항상 모자를 써요."}, {"target": "신발", "meaning_ja": "玄関で「靴」を脱いでください。", "sentence": "현관에서 ____을 벗어 주세요.", "answer": "현관에서 신발을 벗어 주세요."}, {"target": "양말", "meaning_ja": "子供たちは厚い「靴下」をはいて学校に行きました。", "sentence": "아이들은 두꺼운 ____을 신고 학교에 갔어요.", "answer": "아이들은 두꺼운 양말을 신고 학교에 갔어요."}, {"target": "장갑", "meaning_ja": "冬には暖かい「手袋」が必要です。", "sentence": "겨울에는 따뜻한 ____이 필요해요.", "answer": "겨울에는 따뜻한 장갑이 필요해요."}, {"target": "목도리", "meaning_ja": "祖母が私に「マフラー」を編んでくれました。", "sentence": "할머니가 저에게 ____를 짜 주셨어요.", "answer": "할머니가 저에게 목도리를 짜 주셨어요."}, {"target": "코트", "meaning_ja": "外が寒いので「コート」を着てください。", "sentence": "밖이 추우니까 ____를 입으세요.", "answer": "밖이 추우니까 코트를 입으세요."}, {"target": "가방", "meaning_ja": "彼女は学校に行くとき新しい「かばん」を持って行きます。", "sentence": "그녀는 학교에 갈 때 새 ____을 들고 가요.", "answer": "그녀는 학교에 갈 때 새 가방을 들고 가요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20260702-spell-hint-password-markremove"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
