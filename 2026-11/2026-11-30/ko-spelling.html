@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-30 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20260702-spell-hint-password-markremove">
+</head>
+<body>
+
+<main class="shell" data-study-date="2026-11-30" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../index.html">All days</a>
+    <a href="index.html">This day</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-11-30</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-11-30", "questions": [{"target": "피아노", "meaning_ja": "彼女は毎日一時間ずつピアノを練習します。", "sentence": "그녀는 매일 한 시간씩 ____를 연습해요.", "answer": "그녀는 매일 한 시간씩 피아노를 연습해요."}, {"target": "기타", "meaning_ja": "彼は道端でギターを弾いていました。", "sentence": "그는 길거리에서 ____를 치고 있었어요.", "answer": "그는 길거리에서 기타를 치고 있었어요."}, {"target": "바이올린", "meaning_ja": "その子は五歳のときからバイオリンを習いました。", "sentence": "아이는 다섯 살 때부터 ____을 배웠어요.", "answer": "아이는 다섯 살 때부터 바이올린을 배웠어요."}, {"target": "드럼", "meaning_ja": "おじはバンドでドラムを担当しています。", "sentence": "삼촌은 밴드에서 ____을 맡고 있어요.", "answer": "삼촌은 밴드에서 드럼을 맡고 있어요."}, {"target": "플루트", "meaning_ja": "彼女はオーケストラでフルートを吹きます。", "sentence": "그녀는 오케스트라에서 ____를 불어요.", "answer": "그녀는 오케스트라에서 플루트를 불어요."}, {"target": "첼로", "meaning_ja": "その音楽会ではチェロの音が一番印象的でした。", "sentence": "그 음악회에서 ____ 소리가 가장 인상적이었어요.", "answer": "그 음악회에서 첼로 소리가 가장 인상적이었어요."}, {"target": "트럼펫", "meaning_ja": "兄は高校のバンド部でトランペットを吹いています。", "sentence": "형은 고등학교 밴드부에서 ____을 불어요.", "answer": "형은 고등학교 밴드부에서 트럼펫을 불어요."}, {"target": "하프", "meaning_ja": "公演の最後に、ハープの演奏が響き渡りました。", "sentence": "공연 마지막에 ____ 연주가 울려 퍼졌어요.", "answer": "공연 마지막에 하프 연주가 울려 퍼졌어요."}, {"target": "클라리넷", "meaning_ja": "彼は中学生のとき初めてクラリネットを習いました。", "sentence": "그는 중학교 때 ____을 처음 배웠어요.", "answer": "그는 중학교 때 클라리넷을 처음 배웠어요."}, {"target": "색소폰", "meaning_ja": "ジャズバーでサックス奏者が見事なソロを披露しました。", "sentence": "재즈 바에서 ____ 연주자가 멋진 솔로를 선보였어요.", "answer": "재즈 바에서 색소폰 연주자가 멋진 솔로를 선보였어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20260702-spell-hint-password-markremove"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
