@@ -23,7 +23,7 @@
   };
   const newItemState = (key) => {
     if (!state.newItems[key]) {
-      state.newItems[key] = { meaning: "", itemType: "word", r: 0, p: 0, pr: 1, memo: "" };
+      state.newItems[key] = { meaning: "", itemType: "word", r: null, p: 0, pr: 1, memo: "" };
     }
     return state.newItems[key];
   };
@@ -345,7 +345,7 @@
         `- expression: ${expression}`,
         `- meaning_ja: ${cleanText(s.meaning)}`,
         `- item_type: ${s.itemType || "word"}`,
-        `- receptive_score: ${s.r === null ? 0 : s.r}`,
+        `- receptive_score: ${s.r === null ? "" : s.r}`,
         `- manual_priority: ${s.pr === null ? "" : s.pr}`,
         `- memo: ${cleanText(s.memo)}`,
         ""

@@ -228,18 +228,30 @@
     ));
     app.appendChild(activity);
 
-    const receptive = section("受容スコアの分布(Receptive)");
-    receptive.appendChild(renderBarChart(
-      data.receptive.map((row) => ({
+    const receptive = section(
+      "受容スコアの分布(Receptive)",
+      `受容スコアが記録されている項目: ${data.receptiveTotal}/${data.total}`,
+    );
+    receptive.appendChild(renderBarChart([
+      {
+        label: "— 未評価",
+        count: data.receptiveNull,
+        pct: data.total ? (data.receptiveNull / data.total) * 100 : 0,
+        color: NULL_COLOR,
+      },
+      ...data.receptive.map((row) => ({
         label: `${row.score} ${row.label}`,
         count: row.count,
         pct: data.total ? (row.count / data.total) * 100 : 0,
         color: SCORE_COLORS[row.score],
       })),
-    ));
+    ]));
     receptive.appendChild(renderTable(
       ["スコア", "ラベル", "件数", "%"],
-      data.receptive.map((row) => [row.score, row.label, row.count, pct(row.count, data.total)]),
+      [
+        ["—", "未評価(null)", data.receptiveNull, pct(data.receptiveNull, data.total)],
+        ...data.receptive.map((row) => [row.score, row.label, row.count, pct(row.count, data.receptiveTotal)]),
+      ],
     ));
     app.appendChild(receptive);
 
