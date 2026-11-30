@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
 
 * {
   box-sizing: border-box;
@@ -6,6 +6,7 @@
 
 :root {
   color-scheme: light;
+  --study-font: "Noto Sans JP", "Hiragino Sans", "Malgun Gothic", sans-serif;
   --ink: #1d2622;
   --muted: #65736d;
   --paper: #fffaf0;
@@ -24,7 +25,7 @@ body {
     radial-gradient(circle at top left, rgba(242, 212, 155, 0.45), transparent 34rem),
     radial-gradient(circle at 92% 12%, rgba(15, 118, 110, 0.18), transparent 26rem),
     linear-gradient(145deg, #fffaf0 0%, #eef7f2 100%);
-  font-family: "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  font-family: var(--study-font);
   font-feature-settings: "palt";
   line-height: 1.72;
 }
@@ -67,7 +68,7 @@ a {
   background: rgba(255, 255, 255, 0.62);
   color: var(--accent-ink);
   text-decoration: none;
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-size: 0.9rem;
   font-weight: 600;
 }
@@ -87,7 +88,7 @@ a {
 }
 
 .kicker {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   color: var(--accent);
   font-size: 0.86rem;
   font-weight: 700;
@@ -98,7 +99,7 @@ a {
 h1,
 h2,
 h3 {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   line-height: 1.25;
 }
 
@@ -152,7 +153,7 @@ h2 {
 }
 
 .links a {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   border-radius: 14px;
   background: var(--soft);
   padding: 8px 11px;
@@ -184,7 +185,7 @@ h2 {
 }
 
 .audio-label {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   color: var(--accent-ink);
   font-weight: 700;
 }
@@ -198,7 +199,7 @@ h2 {
 }
 
 .reveal summary {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   cursor: pointer;
   color: var(--accent-ink);
   font-weight: 700;
@@ -230,7 +231,7 @@ table {
 
 th {
   background: var(--soft);
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-weight: 700;
   border-bottom: 1px solid var(--line);
   padding: 8px 10px;
@@ -254,7 +255,7 @@ pre {
 }
 
 code {
-  font-family: "SFMono-Regular", Consolas, monospace;
+  font-family: var(--study-font);
 }
 
 .empty {
@@ -294,7 +295,7 @@ mark.study-mark {
   padding: 10px 16px;
   background: rgba(255, 255, 255, 0.94);
   color: var(--accent-ink);
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-size: 0.92rem;
   font-weight: 700;
   box-shadow: 0 8px 22px rgba(31, 51, 43, 0.18);
@@ -317,7 +318,7 @@ mark.study-mark {
 }
 
 .marked-panel summary {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-weight: 700;
   cursor: pointer;
 }
@@ -382,7 +383,7 @@ mark.study-mark {
 }
 
 .review-expression {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-size: 1.08rem;
   font-weight: 700;
 }
@@ -514,7 +515,7 @@ mark.study-mark {
 }
 
 .review-mode > summary {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-weight: 700;
   cursor: pointer;
   padding: 12px 4px;
@@ -601,7 +602,7 @@ mark.study-mark {
 }
 
 .spell-num {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-weight: 700;
   color: var(--accent);
   font-size: 0.82rem;
@@ -674,7 +675,7 @@ mark.study-mark {
 }
 
 .stat-tile-value {
-  font-family: "Lexend", "Atkinson Hyperlegible", "BIZ UDPGothic", "Yu Gothic", sans-serif;
+  font-family: var(--study-font);
   font-size: 2rem;
   font-weight: 700;
   color: var(--accent-ink);
@@ -830,3 +831,26 @@ mark.study-mark {
     grid-template-columns: 64px 1fr;
   }
 }
+:root{--ink:#192f46;--muted:#526778;--line:#c6d4df;--paper:#f1f5f8;--panel:#fff;--accent:#38688f;--accent-ink:#284e6d;--soft:#e8f0f7}
+body{background:var(--paper);font:16px/1.65 var(--study-font)}
+.shell,.desk-header{width:min(1100px,92%);margin:auto}
+.desk-header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.desk-header strong{font:700 25px var(--study-font)}.desk-header a{font-size:13px;color:var(--muted)}
+.shell{padding:22px 0 48px}.topbar{gap:8px;margin-bottom:18px}.topbar a{background:white;border-radius:8px;font-size:13px}
+.hero{padding:0;border:0;background:none;box-shadow:none}.hero h1{font:700 clamp(26px,4vw,36px)/1.25 var(--study-font);letter-spacing:-.035em}
+.card,.material{background:#fff;border-radius:10px;box-shadow:none;border-color:var(--line)}
+.material-content{padding:clamp(18px,4vw,40px)}.material-content p{max-width:78ch}
+.material-content h2{font-size:21px}.archive .links a{font-size:14px;border-radius:6px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #608ab0;outline-offset:3px}
+.desk-header nav {display:flex;align-items:center;gap:16px}
+.shell .stats-link {min-height:44px;padding:8px 16px;background:#fbfdff;color:#345570;box-shadow:0 2px 8px rgba(25,47,70,.05);font-size:15px}
+.desk .topbar {margin-bottom:12px}
+.desk h1 {margin:0;font-size:clamp(24px,3vw,34px)}
+.exercise-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 28px}
+.exercise {display:flex;align-items:center;gap:14px;padding:17px 15px;background:white;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:10px}
+.exercise:hover,.topbar a:hover {border-color:#43749e}
+.exercise-icon {background:#e4eef7;color:#275a86;width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:9px;font-size:20px;font-weight:700}
+.exercise b,.exercise small {display:block}.exercise small {color:var(--muted);font-size:12px}
+.exercise-arrow {margin-left:auto;color:#48749a}
+@media(max-width:820px){.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.exercise-grid{gap:7px}.exercise{display:grid;gap:5px;padding:12px}.exercise-icon{width:32px;height:32px}.exercise-arrow{display:none}.exercise b{font-size:14px}}
