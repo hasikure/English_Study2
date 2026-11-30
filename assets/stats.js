@@ -20,8 +20,6 @@
   // the .bar-track surface (--soft #e7f3ef): contrast, monotone L, and step gaps all pass.
   const SCORE_COLORS = ["#6da7ec", "#3987e5", "#256abf", "#184f95", "#0d366b"];
   const NULL_COLOR = "rgba(101, 115, 109, 0.32)";
-  const STATUS_GOOD = "#0ca30c";
-  const STATUS_CRITICAL = "#d03b3b";
 
   function renderStatTiles(tiles) {
     const grid = document.createElement("div");
@@ -67,58 +65,6 @@
 
       row.append(rowLabel, track, value);
       chart.appendChild(row);
-    });
-    return chart;
-  }
-
-  function renderLegend(items) {
-    const legend = document.createElement("div");
-    legend.className = "chart-legend";
-    items.forEach(({ label, color }) => {
-      const entry = document.createElement("span");
-      entry.className = "legend-entry";
-      const dot = document.createElement("span");
-      dot.className = "legend-dot";
-      dot.style.background = color;
-      entry.append(dot, document.createTextNode(label));
-      legend.appendChild(entry);
-    });
-    return legend;
-  }
-
-  // groups: [{ label, bars: [{ key, count, pct, color, icon }] }]
-  // `icon` is a secondary (non-color) encoding: red/green fails the colorblind
-  // separation check outright (deutan ΔE 4.1, below the 6 floor), so identity
-  // here must not rest on hue alone - see the icon + legend text pairing below.
-  function renderGroupedBarChart(groups) {
-    const chart = document.createElement("div");
-    chart.className = "bar-chart";
-    groups.forEach(({ label, bars }) => {
-      const group = document.createElement("div");
-      group.className = "bar-group";
-      const groupLabel = document.createElement("div");
-      groupLabel.className = "bar-group-label";
-      groupLabel.textContent = label;
-      const groupBars = document.createElement("div");
-      groupBars.className = "bar-group-bars";
-      bars.forEach(({ count, pct: percent, color, icon }) => {
-        const row = document.createElement("div");
-        row.className = "bar-row bar-row-compact";
-        const track = document.createElement("div");
-        track.className = "bar-track";
-        const fill = document.createElement("div");
-        fill.className = "bar-fill";
-        fill.style.width = `${Math.max(percent, percent > 0 ? 1.5 : 0)}%`;
-        fill.style.background = color;
-        track.appendChild(fill);
-        const value = document.createElement("div");
-        value.className = "bar-row-value";
-        value.textContent = `${icon ? icon + " " : ""}${count}`;
-        row.append(track, value);
-        groupBars.appendChild(row);
-      });
-      group.append(groupLabel, groupBars);
-      chart.appendChild(group);
     });
     return chart;
   }
@@ -193,9 +139,6 @@
   function buildApp() {
     app.textContent = "";
 
-    const TYPE_LABELS = { idiom: "イディオム", pattern: "パターン", word: "単語" };
-    const typeLabel = (t) => TYPE_LABELS[t] || t;
-
     const updated = document.createElement("p");
     updated.className = "review-note";
     updated.textContent = `更新日時: ${data.updated}`;
@@ -211,8 +154,8 @@
     app.appendChild(overview);
 
     const activity = section(
-      "直近の学習状況",
-      "月ごとの最終学習件数(今月をハイライト)",
+      "学習回数",
+      "月ごとの学習回数(今月をハイライト)",
     );
     const lastIndex = data.monthlyActivity.length - 1;
     activity.appendChild(renderColumnChart(
@@ -229,78 +172,58 @@
     app.appendChild(activity);
 
     const receptive = section(
-      "受容スコアの分布(Receptive)",
-      `受容スコアが記録されている項目: ${data.receptiveTotal}/${data.total}`,
+      "Receptive Score",
+      `recorded: ${data.receptiveTotal}/${data.total}`,
     );
     receptive.appendChild(renderBarChart([
       {
-        label: "— 未評価",
+        label: "Unrated",
         count: data.receptiveNull,
         pct: data.total ? (data.receptiveNull / data.total) * 100 : 0,
         color: NULL_COLOR,
       },
       ...data.receptive.map((row) => ({
-        label: `${row.score} ${row.label}`,
+        label: `${row.score}`,
         count: row.count,
         pct: data.total ? (row.count / data.total) * 100 : 0,
         color: SCORE_COLORS[row.score],
       })),
     ]));
     receptive.appendChild(renderTable(
-      ["スコア", "ラベル", "件数", "%"],
+      ["Score", "Count", "%"],
       [
-        ["—", "未評価(null)", data.receptiveNull, pct(data.receptiveNull, data.total)],
-        ...data.receptive.map((row) => [row.score, row.label, row.count, pct(row.count, data.receptiveTotal)]),
+        ["Unrated", data.receptiveNull, pct(data.receptiveNull, data.total)],
+        ...data.receptive.map((row) => [row.score, row.count, pct(row.count, data.receptiveTotal)]),
       ],
     ));
     app.appendChild(receptive);
 
     const productive = section(
-      "産出スコアの分布(Productive)",
-      `産出スコアが記録されている項目: ${data.productiveTotal}/${data.total}`,
+      "Productive Score",
+      `recorded: ${data.productiveTotal}/${data.total}`,
     );
     productive.appendChild(renderBarChart([
       {
-        label: "— 未記録",
+        label: "Unrated",
         count: data.productiveNull,
         pct: data.total ? (data.productiveNull / data.total) * 100 : 0,
         color: NULL_COLOR,
       },
       ...data.productive.map((row) => ({
-        label: `${row.score} ${row.label}`,
+        label: `${row.score}`,
         count: row.count,
         pct: data.total ? (row.count / data.total) * 100 : 0,
         color: SCORE_COLORS[row.score],
       })),
     ]));
     productive.appendChild(renderTable(
-      ["スコア", "ラベル", "件数", "%"],
+      ["Score", "Count", "%"],
       [
-        ["—", "未記録(null)", data.productiveNull, pct(data.productiveNull, data.total)],
-        ...data.productive.map((row) => [row.score, row.label, row.count, pct(row.count, data.productiveTotal)]),
+        ["Unrated", data.productiveNull, pct(data.productiveNull, data.total)],
+        ...data.productive.map((row) => [row.score, row.count, pct(row.count, data.productiveTotal)]),
       ],
     ));
     app.appendChild(productive);
-
-    const types = section("項目タイプ別の内訳");
-    types.appendChild(renderLegend([
-      { label: "▼ r≤1 弱い", color: STATUS_CRITICAL },
-      { label: "▲ r≥3 強い", color: STATUS_GOOD },
-    ]));
-    types.appendChild(renderGroupedBarChart(
-      data.types.map((row) => ({
-        label: typeLabel(row.type),
-        bars: [
-          { key: "weak", count: row.rLow, pct: row.total ? (row.rLow / row.total) * 100 : 0, color: STATUS_CRITICAL, icon: "▼" },
-          { key: "strong", count: row.rHigh, pct: row.total ? (row.rHigh / row.total) * 100 : 0, color: STATUS_GOOD, icon: "▲" },
-        ],
-      })),
-    ));
-    types.appendChild(renderTable(
-      ["タイプ", "合計", "r≤1(弱い)", "r≥3(強い)"],
-      data.types.map((row) => [typeLabel(row.type), row.total, row.rLow, row.rHigh]),
-    ));
-    app.appendChild(types);
   }
 
   // --- Optional password gate (hash embedded; plaintext stays in local .env) ---
