@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-07 Listening</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-07" data-study-mode="listening">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-07</div>
+    <h1>Listening</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Listening</h1>
+<h2>Script</h2>
+<p>Last weekend, my family drove to the beach for a short trip. After two hours in the car, our old car suddenly had a breakdown on a quiet road. We waited for help, and my legs felt stiff from sitting so long. While we waited, we decided to eat out at a small diner nearby. The diner was busy because of a local festival. In connection with the festival, many shops in town were open late. A kind mechanic came and looked at our car. He said he could only fix it temporarily, so we should visit a real garage soon. Even so, we had a nice day. We ate good food, talked, and laughed about our bad luck with the car. Sometimes small problems like this turn into good memories.</p>
+<h2>Japanese Translation</h2>
+<p>先週末、私たち家族は海辺へ小旅行に出かけました。車で2時間ほど走ったところで、古い車が突然故障してしまいました。助けを待っている間、長く座っていたせいで脚がこわばっていました。待っている間、私たちは近くの小さな食堂で外食することにしました。その食堂は地元のお祭りのせいで混んでいました。お祭りに関連して、町の多くの店が遅くまで開いていました。親切な整備士が来て車を見てくれました。彼は一時的にしか直せないので、近いうちにちゃんとした修理工場に行った方がいいと言いました。それでも、私たちは楽しい一日を過ごしました。おいしいものを食べ、話をし、車の運の悪さを笑い合いました。こういう小さなトラブルが、時にはいい思い出になるものです。</p>
+<h2>Today&#x27;s Items</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Expression</th><th>日本語</th></tr></thead>
+<tbody>
+<tr><td>eat out</td><td>外食する</td></tr>
+<tr><td>in connection with</td><td>〜に関連して</td></tr>
+<tr><td>stiff</td><td>堅い,(体が)こわばった</td></tr>
+<tr><td>breakdown</td><td>故障</td></tr>
+<tr><td>temporarily</td><td>一時的に</td></tr>
+</tbody></table></div>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

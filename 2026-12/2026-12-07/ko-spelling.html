@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-07 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-07" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-07</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-07", "questions": [{"target": "당근", "meaning_ja": "うさぎはにんじんがとても好きです。", "sentence": "토끼는 ____을 아주 좋아해요.", "answer": "토끼는 당근을 아주 좋아해요."}, {"target": "양파", "meaning_ja": "母は玉ねぎを切りながら涙を流しました。", "sentence": "어머니가 ____를 썰면서 눈물을 흘리셨어요.", "answer": "어머니가 양파를 썰면서 눈물을 흘리셨어요."}, {"target": "감자", "meaning_ja": "このレストランはじゃがいもスープが有名です。", "sentence": "이 식당은 ____ 수프가 유명해요.", "answer": "이 식당은 감자 수프가 유명해요."}, {"target": "오이", "meaning_ja": "暑い日には冷たいきゅうりがおいしいです。", "sentence": "더운 날에는 시원한 ____가 맛있어요.", "answer": "더운 날에는 시원한 오이가 맛있어요."}, {"target": "배추", "meaning_ja": "冬になると白菜でキムチをたくさん漬けます。", "sentence": "겨울이 되면 ____로 김치를 많이 담가요.", "answer": "겨울이 되면 배추로 김치를 많이 담가요."}, {"target": "버섯", "meaning_ja": "彼はピザの上にきのこをたっぷりのせました。", "sentence": "그는 피자 위에 ____을 듬뿍 올렸어요.", "answer": "그는 피자 위에 버섯을 듬뿍 올렸어요."}, {"target": "고추", "meaning_ja": "この料理は唐辛子が入っていて少し辛いです。", "sentence": "이 음식은 ____가 들어가서 조금 매워요.", "answer": "이 음식은 고추가 들어가서 조금 매워요."}, {"target": "마늘", "meaning_ja": "祖母は料理ににんにくをたくさん入れます。", "sentence": "할머니는 요리에 ____을 많이 넣으세요.", "answer": "할머니는 요리에 마늘을 많이 넣으세요."}, {"target": "콩", "meaning_ja": "子どもたちは豆をあまり食べようとしません。", "sentence": "아이들은 ____을 잘 안 먹으려고 해요.", "answer": "아이들은 콩을 잘 안 먹으려고 해요."}, {"target": "호박", "meaning_ja": "秋にはかぼちゃで作ったスープが人気です。", "sentence": "가을에는 ____으로 만든 수프가 인기예요.", "answer": "가을에는 호박으로 만든 수프가 인기예요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

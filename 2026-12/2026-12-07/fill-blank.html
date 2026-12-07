@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-07 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-07" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-07</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>The teacher finally t___ ______ __ how hard Mia was working in class.</li>
+<li>His calm b______ made everyone in the room feel relaxed.</li>
+<li>The news report said police had arrested a man accused of r___ in the area.</li>
+<li>She started to f___ when her flight was delayed for the third time.</li>
+<li>He kept p__ ___ his dentist appointment because he was scared.</li>
+<li>It was raining, so the kids played i_____ all afternoon.</li>
+<li>Eating vegetables every day helps you s___ _______.</li>
+<li>She reads the news every morning to k___ _______ __ what&#x27;s happening in the world.</li>
+<li>The city decided to b_____ an award on the young scientist.</li>
+<li>A small island lies o__ ___ _____ of this town.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>先生はついに、ミアがクラスでどれだけ一生懸命頑張っているかに気づきました。</li>
+<li>彼の落ち着いた態度は、部屋にいたみんなをリラックスさせました。</li>
+<li>ニュース速報によると、警察はその地域での強姦容疑で男を逮捕したとのことです。</li>
+<li>フライトが3回目の遅延になったとき、彼女はいらだち始めました。</li>
+<li>彼は怖くて、歯医者の予約をずっと延期し続けていました。</li>
+<li>雨が降っていたので、子どもたちは午後じゅう室内で遊んでいました。</li>
+<li>毎日野菜を食べることは、健康を保つのに役立ちます。</li>
+<li>彼女は世界で何が起きているかに遅れずについていくため、毎朝ニュースを読みます。</li>
+<li>市はその若い科学者に賞を授けることを決めました。</li>
+<li>この町の沖合に小さな島があります。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>take notice of</li>
+<li>bearing</li>
+<li>rape</li>
+<li>fume</li>
+<li>put off</li>
+<li>inside</li>
+<li>stay healthy</li>
+<li>keep abreast of</li>
+<li>bestow</li>
+<li>off the coast</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>take notice of | 〜に気づく</li>
+<li>bearing | 態度,物腰</li>
+<li>rape | 強姦</li>
+<li>fume | いらだつ,腹を立てる</li>
+<li>put off | 〜を延期する</li>
+<li>inside | 内部で,屋内で</li>
+<li>stay healthy | 健康を保つ</li>
+<li>keep abreast of | 〜に遅れずについていく</li>
+<li>bestow | 〜を授ける</li>
+<li>off the coast | 沖合に</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
