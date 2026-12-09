@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-09 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-09" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-09</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>The hikers were caught in the m____ of a sudden storm.</li>
+<li>The cat was hiding u_________ the sofa.</li>
+<li>I_ _ ____, the trip was a complete disaster.</li>
+<li>She works in the healthcare s_____.</li>
+<li>The garden looked messy because the hedges were u________.</li>
+<li>She lit some i______ to make the room smell nice.</li>
+<li>He was f__ __ with his noisy neighbors.</li>
+<li>It rained for five days i_ _ ___.</li>
+<li>The company started a new i_________ to help the environment.</li>
+<li>My uncle is very l______ and never judges other people&#x27;s choices.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>ハイカーたちは突然の嵐の真っただ中に巻き込まれました。</li>
+<li>猫はソファの下に隠れていました。</li>
+<li>要するに、その旅行は完全な大失敗でした。</li>
+<li>彼女は医療部門で働いています。</li>
+<li>生け垣が手入れされていなかったので、庭は散らかって見えました。</li>
+<li>彼女は部屋をいい香りにするためにお香をたきました。</li>
+<li>彼はうるさい隣人にうんざりしていました。</li>
+<li>5日間連続で雨が降りました。</li>
+<li>その会社は環境を守るための新しい取り組みを始めました。</li>
+<li>私のおじはとても心が広く、他人の選択を決して批判しません。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>midst</li>
+<li>underneath</li>
+<li>in a word</li>
+<li>sector</li>
+<li>untrimmed</li>
+<li>incense</li>
+<li>fed up</li>
+<li>in a row</li>
+<li>initiative</li>
+<li>liberal</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>midst | 真っただ中</li>
+<li>underneath | 〜の下に</li>
+<li>in a word | 要するに</li>
+<li>sector | 部門</li>
+<li>untrimmed | 手入れされていない</li>
+<li>incense | お香</li>
+<li>fed up | うんざりしている</li>
+<li>in a row | 連続して</li>
+<li>initiative | 取り組み</li>
+<li>liberal | 心の広い,寛大な</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

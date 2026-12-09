@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-09 Review</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-09" data-study-mode="review">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-09</div>
+    <h1>Review</h1>
+    <p class="review-note">スコアを付けた項目と、意味を書いた New Items だけが送信対象になります。入力途中の内容はこの端末に自動保存されます。</p>
+    <p class="review-note">わかる(receptive): 0 初見 / 1 少し / 2 だいたい / 3 かなり / 4 安定 ・ 使える(productive)も同じ目安</p>
+  </section>
+  <script type="application/json" id="review-data">{"date": "2026-12-09", "repo": "hasikure/Management", "titlePrefix": "[english-review]", "modes": [{"mode": "reading", "label": "Reading", "items": [{"id": 2105, "expression": "shell", "meaning": "〈貝など〉‘の'殻を取る,〈豆〉‘の'さやを取る  / …‘に'弾丸(砲弾)を浴びせる,‘を'砲撃する"}, {"id": 3430, "expression": "hand down A to B", "meaning": "AをBに伝える／譲る"}, {"id": 2654, "expression": "wit", "meaning": "〈U〉『機知』,機転,ウィット / 〈C〉『機知に富む人』,機転のきく人 / 《複数形で;単数扱い》『理解(表現)力』,知性 / 《複数形で》(物事を見抜いたりもくろんだりする)才覚,才知 / 《複数形で;単数扱い》正気"}, {"id": 3999, "expression": "some day", "meaning": "いつか"}, {"id": 4019, "expression": "stem from", "meaning": "〜に由来する"}, {"id": 760, "expression": "enhance", "meaning": "〈他〉...の程度を高める, ...の価値を高める, ...を向上させる"}, {"id": 2921, "expression": "be eligible for", "meaning": "〜の資格がある"}]}, {"mode": "listening", "label": "Listening", "items": [{"id": 2631, "expression": "well-paid", "meaning": "高給の"}, {"id": 709, "expression": "duplicate", "meaning": "〈C〉写し,複製"}, {"id": 1577, "expression": "outcome", "meaning": "〈C〉（会議や活動などの）最終的な結果,結論,成果"}, {"id": 4162, "expression": "under pressure to do", "meaning": "〜するよう圧力を受けて"}, {"id": 981, "expression": "gleam", "meaning": "〈C〉《…の》きらめき, 薄明かり《of ...》 / 《希望・感情などの》ひらめき,かすかな表れ《of ...》 /"}]}, {"mode": "fill-blank", "label": "Fill in the Blank", "items": [{"id": 1416, "expression": "midst", "meaning": "中央,まん中 / =[[amid]]"}, {"id": 2494, "expression": "underneath", "meaning": "下に, 下の方に"}, {"id": 3487, "expression": "in a word", "meaning": "要は，要するに"}, {"id": 2071, "expression": "sector", "meaning": "扇形  / 軍事作戦地区  / (肉事などの)部門"}, {"id": 2545, "expression": "untrimmed", "meaning": "(植木などが)刈り込まれていない / (髪・芝生などが)手入れされていない"}, {"id": 1148, "expression": "incense", "meaning": "香,香料 / 香煙,香のかおり / (一般に)良いかおり,芳香"}, {"id": 868, "expression": "fed up", "meaning": "《...に》うんざりしている,がっかりした,不愉快な《with ...》"}, {"id": 3484, "expression": "in a row", "meaning": "連続して／一列に"}, {"id": 1187, "expression": "initiative", "meaning": "取り組み / 主導権 / 自主性"}, {"id": 1320, "expression": "liberal", "meaning": "(政治・宗教上の)自由主義の  / 寛大な,偏見のない,心の広い  / 気前がよい,物惜しみをしない  / (物が)豊富な  / (翻訳などが)字句通りでない  / 自由主義者  / 《またL-》自由党員"}]}], "passwordSalt": "english-study-review-v1", "passwordHash": "caf3d7655f20284f82a86afdc11af9886c8eb38e13695882bafc32f77c9d72e9"}</script>
+  <div id="review-app"></div>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script src="../../assets/review.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
