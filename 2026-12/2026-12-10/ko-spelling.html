@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-10 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-10" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-10</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-10", "questions": [{"target": "냄비", "meaning_ja": "鍋の水がもう沸いています。", "sentence": "____에 물이 벌써 끓고 있어요.", "answer": "냄비에 물이 벌써 끓고 있어요."}, {"target": "프라이팬", "meaning_ja": "フライパンに油を少し入れてください。", "sentence": "____에 기름을 조금 넣어 주세요.", "answer": "프라이팬에 기름을 조금 넣어 주세요."}, {"target": "칼", "meaning_ja": "包丁で野菜を小さく切りました。", "sentence": "____로 채소를 작게 잘랐어요.", "answer": "칼로 채소를 작게 잘랐어요."}, {"target": "도마", "meaning_ja": "まな板の上に肉を乗せておきました。", "sentence": "____ 위에 고기를 올려 놓았어요.", "answer": "도마 위에 고기를 올려 놓았어요."}, {"target": "숟가락", "meaning_ja": "スプーンで国を一口食べてみました。", "sentence": "____으로 국을 한 입 먹어 봤어요.", "answer": "숟가락으로 국을 한 입 먹어 봤어요."}, {"target": "젓가락", "meaning_ja": "箸の使い方を少しずつ覚えています。", "sentence": "____ 사용법을 조금씩 배우고 있어요.", "answer": "젓가락 사용법을 조금씩 배우고 있어요."}, {"target": "그릇", "meaning_ja": "この器にご飯をよそってください。", "sentence": "이 ____에 밥을 담아 주세요.", "answer": "이 그릇에 밥을 담아 주세요."}, {"target": "접시", "meaning_ja": "お皿が割れないように気をつけてください。", "sentence": "____가 깨지지 않게 조심하세요.", "answer": "접시가 깨지지 않게 조심하세요."}, {"target": "국자", "meaning_ja": "お玉でスープをすくいました。", "sentence": "____로 국물을 떴어요.", "answer": "국자로 국물을 떴어요."}, {"target": "믹서", "meaning_ja": "ミキサーで果物をジュースにしました。", "sentence": "____로 과일을 갈아서 주스를 만들었어요.", "answer": "믹서로 과일을 갈아서 주스를 만들었어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

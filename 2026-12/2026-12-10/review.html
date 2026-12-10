@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-10 Review</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-10" data-study-mode="review">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-10</div>
+    <h1>Review</h1>
+    <p class="review-note">スコアを付けた項目と、意味を書いた New Items だけが送信対象になります。入力途中の内容はこの端末に自動保存されます。</p>
+    <p class="review-note">わかる(receptive): 0 初見 / 1 少し / 2 だいたい / 3 かなり / 4 安定 ・ 使える(productive)も同じ目安</p>
+  </section>
+  <script type="application/json" id="review-data">{"date": "2026-12-10", "repo": "hasikure/Management", "titlePrefix": "[english-review]", "modes": [{"mode": "reading", "label": "Reading", "items": [{"id": 3975, "expression": "serve as", "meaning": "〜として役立つ／務める"}, {"id": 2472, "expression": "tyranny", "meaning": "〈U〉『圧制』 / 〈C〉《しばしば複数形で》暴虐行為 / 〈U〉専制政治,専制 / 〈C〉(古代ギリシヤの)僣主政治"}, {"id": 1486, "expression": "naughty", "meaning": "(子供が)『いたずらな』 / 《遠回しに》みだらな,わいせつな"}, {"id": 4207, "expression": "withdraw from", "meaning": "〜から撤退する／脱退する"}, {"id": 923, "expression": "foreman", "meaning": "〈C〉(工場などの)職長, (建設工事などの)監督 / 陪審長"}, {"id": 3018, "expression": "be prepared to do", "meaning": "〜する準備ができている"}, {"id": 2687, "expression": "youthful", "meaning": "(人が)『若い』 / 若者に特有の,青年にふさわしい,(洋服・髪型などが)若い人向けの"}]}, {"mode": "listening", "label": "Listening", "items": [{"id": 4103, "expression": "think highly of", "meaning": "〜を高く評価する"}, {"id": 1348, "expression": "lower", "meaning": "(…に向かって)顔をしかめる,まゆをひそめる《+『at(on, upon)』+『名』》 / 〈空模様が〉険悪になる,〈雨などが〉降りそうな / しかめっつら / 険悪な空模様"}, {"id": 2300, "expression": "superb", "meaning": "見事な,すばらしい / 上質の / 豪華な / 壮麗な,堂々とした / 雄大な"}, {"id": 1070, "expression": "honorable", "meaning": "(道徳的に)『りっぱな』,高潔な / 名誉(栄光)をもたらす,賞賛に値する / 身分の高い,高名の / 栄誉をもってなされる"}, {"id": 406, "expression": "compensation", "meaning": "補償 / 賠償 / 報酬 / 弁償 / 償い"}]}, {"mode": "fill-blank", "label": "Fill in the Blank", "items": [{"id": 2968, "expression": "be hungry for", "meaning": "〜を渇望している"}, {"id": 1001, "expression": "grain", "meaning": "〈C〉《穀類の》粒《of ...》 / 〈U〉《集合的に》穀物, 穀類 / 〈C〉《おもに否定文で》ごく少量,ほんの少し《の…》《of ...》"}, {"id": 501, "expression": "countryman", "meaning": "《one's ~》同国人 / いなか者"}, {"id": 4130, "expression": "to start with", "meaning": "まず第一に"}, {"id": 2915, "expression": "be devoted to", "meaning": "〜に専念している／〜に献身している"}, {"id": 431, "expression": "condemn", "meaning": "を非難する / を有罪と決定する"}, {"id": 3748, "expression": "make up for", "meaning": "〜を補う"}, {"id": 3212, "expression": "cool down", "meaning": "冷える／冷静になる"}, {"id": 326, "expression": "cello", "meaning": "チェロ(楽器)[violoncelloの短縮形]"}, {"id": 1982, "expression": "revival", "meaning": "〈U〉〈C〉(生命・意識・元気などの)回復;(…を)生き返らせること《+of+名》  / 〈U〉〈C〉(習慣・流行などの)復活,よみがえり《+of+名》  / 〈C〉(…の)再上演,再上映《+of+名》  / 〈U〉信仰復興;〈C〉信仰復興伝道集会"}]}], "passwordSalt": "english-study-review-v1", "passwordHash": "caf3d7655f20284f82a86afdc11af9886c8eb38e13695882bafc32f77c9d72e9"}</script>
+  <div id="review-app"></div>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script src="../../assets/review.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

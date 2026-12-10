@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-10 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-10" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-10</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>After losing five matches in a row, the players seemed to b_ ______ ___ a win.</li>
+<li>There wasn&#x27;t a single g____ of rice left in the jar after dinner.</li>
+<li>Meeting a fellow c_________ in a foreign airport made her feel instantly at home.</li>
+<li>T_ _____ ____, the kitchen needs a new sink before we even think about the floor.</li>
+<li>Her grandfather seemed to b_ _______ __ growing roses in the small garden behind the house.</li>
+<li>The neighbors quickly began to c______ the loud construction noise that started at dawn.</li>
+<li>He brought flowers to m___ __ ___ forgetting her birthday last week.</li>
+<li>After the argument, they both went for a walk to c___ ____ before talking again.</li>
+<li>She has practiced the c____ every evening since she was seven years old.</li>
+<li>The old theater is finally seeing a r______ after being closed for over a decade.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>5連敗した後、選手たちはどうしても勝利を渇望しているように見えました。</li>
+<li>夕食の後、瓶の中には米粒一つ残っていませんでした。</li>
+<li>外国の空港で同国人に出会って、彼女はすぐに安心した気持ちになりました。</li>
+<li>まず第一に、床のことを考える前に台所には新しいシンクが必要です。</li>
+<li>彼女の祖父は、家の裏の小さな庭でバラを育てることに専念しているようでした。</li>
+<li>近所の人たちは、夜明けから始まった工事の騒音をすぐに非難し始めました。</li>
+<li>彼は先週彼女の誕生日を忘れたことを埋め合わせるために花を持ってきました。</li>
+<li>口論の後、二人はもう一度話す前に頭を冷やすために散歩に出かけました。</li>
+<li>彼女は7歳の時からずっと毎晩チェロの練習をしています。</li>
+<li>その古い劇場は、10年以上閉まっていた後、ついに復活を遂げつつあります。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>be hungry for</li>
+<li>grain</li>
+<li>countryman</li>
+<li>to start with</li>
+<li>be devoted to</li>
+<li>condemn</li>
+<li>make up for</li>
+<li>cool down</li>
+<li>cello</li>
+<li>revival</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>be hungry for | 〜を渇望している</li>
+<li>grain | 穀物の粒</li>
+<li>countryman | 同国人</li>
+<li>to start with | まず第一に</li>
+<li>be devoted to | 〜に専念している</li>
+<li>condemn | 非難する</li>
+<li>make up for | 〜を補う</li>
+<li>cool down | 冷静になる</li>
+<li>cello | チェロ</li>
+<li>revival | 復活,回復</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

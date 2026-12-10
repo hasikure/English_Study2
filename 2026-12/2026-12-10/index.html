@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026年12月10日（木）の演習</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell desk">
+  <nav class="topbar"><a href="../../stats.html" class="stats-link">📊 進捗を見る</a></nav>
+  <h1>2026年12月10日（木）の演習</h1>
+  <nav class="exercise-grid" aria-label="2026年12月10日（木）の演習"><a class="exercise" href="reading.html"><span class="exercise-icon" aria-hidden="true">Aa</span><span><b lang="en">Reading</b><small>英文読解</small></span><span class="exercise-arrow" aria-hidden="true">→</span></a><a class="exercise" href="listening.html"><span class="exercise-icon" aria-hidden="true">♫</span><span><b lang="en">Listening</b><small>聞き取り</small></span><span class="exercise-arrow" aria-hidden="true">→</span></a><a class="exercise" href="fill-blank.html"><span class="exercise-icon" aria-hidden="true">[ ]</span><span><b lang="en">Fill in the Blank</b><small>穴埋め</small></span><span class="exercise-arrow" aria-hidden="true">→</span></a><a class="exercise" href="ko-episode.html"><span class="exercise-icon" aria-hidden="true">한</span><span><b lang="en">Korean Episode</b><small>韓国語の本文・文法</small></span><span class="exercise-arrow" aria-hidden="true">→</span></a><a class="exercise" href="ko-spelling.html"><span class="exercise-icon" aria-hidden="true">가</span><span><b lang="en">Korean Spelling</b><small>韓国語の綴り</small></span><span class="exercise-arrow" aria-hidden="true">→</span></a><a class="exercise" href="review.html"><span class="exercise-icon" aria-hidden="true">↻</span><span><b lang="en">Review</b><small>復習</small></span><span class="exercise-arrow" aria-hidden="true">→</span></a></nav>
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
