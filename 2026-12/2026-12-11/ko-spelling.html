@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-11 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-11" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-11</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-11", "questions": [{"target": "기쁨", "meaning_ja": "喜びの涙がこぼれました。", "sentence": "____의 눈물이 흘러나왔어요.", "answer": "기쁨의 눈물이 흘러나왔어요."}, {"target": "슬픔", "meaning_ja": "その知らせを聞いて大きな悲しみを感じました。", "sentence": "그 소식을 듣고 큰 ____을 느꼈어요.", "answer": "그 소식을 듣고 큰 슬픔을 느꼈어요."}, {"target": "분노", "meaning_ja": "彼の怒りは簡単には収まりませんでした。", "sentence": "그의 ____는 쉽게 가라앉지 않았어요.", "answer": "그의 분노는 쉽게 가라앉지 않았어요."}, {"target": "불안", "meaning_ja": "試験前日の夜は不安のせいでよく眠れませんでした。", "sentence": "시험 전날 밤에는 ____ 때문에 잠을 설쳤어요.", "answer": "시험 전날 밤에는 불안 때문에 잠을 설쳤어요."}, {"target": "행복", "meaning_ja": "家族と一緒に過ごす時間が一番の幸せです。", "sentence": "가족과 함께하는 시간이 가장 큰 ____이에요.", "answer": "가족과 함께하는 시간이 가장 큰 행복이에요."}, {"target": "우울", "meaning_ja": "雨の日にはなんとなく憂鬱な気分になります。", "sentence": "비 오는 날에는 괜히 ____한 기분이 들어요.", "answer": "비 오는 날에는 괜히 우울한 기분이 들어요."}, {"target": "외로움", "meaning_ja": "一人で過ごしながら孤独をたくさん感じました。", "sentence": "혼자 지내면서 ____을 많이 느꼈어요.", "answer": "혼자 지내면서 외로움을 많이 느꼈어요."}, {"target": "긴장", "meaning_ja": "発表の前には誰でも緊張するものです。", "sentence": "발표 전에는 누구나 ____을 하기 마련이에요.", "answer": "발표 전에는 누구나 긴장을 하기 마련이에요."}, {"target": "설렘", "meaning_ja": "旅行前夜はいつもときめきでいっぱいです。", "sentence": "여행 전날 밤은 늘 ____으로 가득해요.", "answer": "여행 전날 밤은 늘 설렘으로 가득해요."}, {"target": "만족", "meaning_ja": "その結果にみんなが満足を示しました。", "sentence": "그 결과에 모두가 ____을 표시했어요.", "answer": "그 결과에 모두가 만족을 표시했어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

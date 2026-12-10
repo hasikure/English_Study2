@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-11 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-11" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-11</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>After the drought, clean water became extremely s_____ in the village.</li>
+<li>The parrot used its sharp b___ to crack open the seed.</li>
+<li>N_ ______ ___ hard she tried, the stain would not come out of the shirt.</li>
+<li>The small tent was set up o_ ___ _______ __ the festival, far from the main stage.</li>
+<li>Even an o____ of extra sugar made the cake too sweet.</li>
+<li>It had been raining o_ ___ ___ all weekend, so we never went to the beach.</li>
+<li>She opened her speech with a famous q________ from her favorite author.</li>
+<li>The new parking rules will g_ ____ ______ next Monday.</li>
+<li>The doctor reminded him to take his m_________ every morning after breakfast.</li>
+<li>We waited for our friends in the hotel l____ before heading out to dinner.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>干ばつの後、その村ではきれいな水がとても少なくなりました。</li>
+<li>そのオウムは鋭いくちばしを使って種の殻を割りました。</li>
+<li>どんなに頑張っても、そのシミはシャツから取れませんでした。</li>
+<li>その小さなテントは、メインステージから離れた、お祭りの主流から外れた端のほうに設置されていました。</li>
+<li>ほんの少量の砂糖を加えただけでも、そのケーキは甘すぎました。</li>
+<li>週末じゅう雨が降ったりやんだりしていたので、私たちは一度もビーチに行きませんでした。</li>
+<li>彼女はお気に入りの作家の有名な引用から、スピーチを始めました。</li>
+<li>新しい駐車ルールは来週の月曜日から実施されます。</li>
+<li>医者は彼に、朝食後毎朝薬を飲むように念を押しました。</li>
+<li>私たちは夕食に出かける前に、ホテルのロビーで友達を待ちました。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>scarce</li>
+<li>beak</li>
+<li>no matter how</li>
+<li>on the fringes of</li>
+<li>ounce</li>
+<li>on and off</li>
+<li>quotation</li>
+<li>go into effect</li>
+<li>medication</li>
+<li>lobby</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>scarce | 少ない,珍しい</li>
+<li>beak | くちばし</li>
+<li>no matter how | どんなに〜でも</li>
+<li>on the fringes of | 〜の周辺で,主流から外れて</li>
+<li>ounce | 少量</li>
+<li>on and off | 断続的に,時々</li>
+<li>quotation | 引用</li>
+<li>go into effect | 実施される</li>
+<li>medication | 薬剤</li>
+<li>lobby | ロビー</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
