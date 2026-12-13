@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-13 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-13" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-13</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-13", "questions": [{"target": "상자", "meaning_ja": "箱の中に本をたくさん入れました。", "sentence": "____ 안에 책을 많이 넣었어요.", "answer": "상자 안에 책을 많이 넣었어요."}, {"target": "테이프", "meaning_ja": "テープで箱をしっかり閉じました。", "sentence": "____로 상자를 단단히 닫았어요.", "answer": "테이프로 상자를 단단히 닫았어요."}, {"target": "에어캡", "meaning_ja": "割れやすい接触をプチプチで包みました。", "sentence": "깨지기 쉬운 그릇을 ____으로 쌌어요.", "answer": "깨지기 쉬운 그릇을 에어캡으로 쌌어요."}, {"target": "카트", "meaning_ja": "台車に荷物を載せてエレベーターまで運びました。", "sentence": "____에 짐을 싣고 엘리베이터까지 옮겼어요.", "answer": "카트에 짐을 싣고 엘리베이터까지 옮겼어요."}, {"target": "라벨", "meaning_ja": "すべての箱にラベルを貼っておきました。", "sentence": "모든 상자에 ____을 붙여 놓았어요.", "answer": "모든 상자에 라벨을 붙여 놓았어요."}, {"target": "끈", "meaning_ja": "ひもで荷物をしっかり結びました。", "sentence": "____으로 짐을 단단히 묶었어요.", "answer": "끈으로 짐을 단단히 묶었어요."}, {"target": "포장지", "meaning_ja": "包装紙が足りなくて急いで追加で買いました。", "sentence": "____가 부족해서 급하게 더 샀어요.", "answer": "포장지가 부족해서 급하게 더 샀어요."}, {"target": "신문지", "meaning_ja": "新聞紙でグラスを一つずつ包みました。", "sentence": "____로 유리잔을 하나씩 쌌어요.", "answer": "신문지로 유리잔을 하나씩 쌌어요."}, {"target": "바구니", "meaning_ja": "かごの中に小さな物をまとめて入れました。", "sentence": "____ 안에 작은 물건들을 모아 넣었어요.", "answer": "바구니 안에 작은 물건들을 모아 넣었어요."}, {"target": "정리함", "meaning_ja": "収納ケースに書類を分けて入れました。", "sentence": "____에 서류를 나눠서 넣었어요.", "answer": "정리함에 서류를 나눠서 넣었어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

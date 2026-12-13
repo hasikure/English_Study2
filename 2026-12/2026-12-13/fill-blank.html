@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-13 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-13" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-13</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>After the big accident, traffic on the highway seemed to b_ __ _ __________ for almost two hours.</li>
+<li>The manager tried to g____ ____ the mistake instead of explaining it clearly.</li>
+<li>The nurse checked his r__________ rate before moving on to the next patient.</li>
+<li>It took him a while, but he finally c____ __ __ what the joke really meant.</li>
+<li>She read her grandfather&#x27;s o_______ in the local newspaper with tears in her eyes.</li>
+<li>The officer stopped to i______ every bag before allowing passengers through the gate.</li>
+<li>They have been w___ __ the new bridge design for almost six months now.</li>
+<li>He sat by the window for an hour, quietly p_____ his next move in the game.</li>
+<li>She couldn&#x27;t open the jar because the l__ was stuck too tight.</li>
+<li>We had breakfast on the hotel&#x27;s t______, looking out over the whole bay.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>大きな事故の後、高速道路の交通はほぼ2時間、完全に止まってしまったようでした。</li>
+<li>マネージャーは、そのミスをはっきり説明する代わりに軽く流そうとしました。</li>
+<li>看護師は次の患者に移る前に、彼の呼吸数を確認しました。</li>
+<li>少し時間がかかりましたが、彼はついにその冗談の本当の意味に気づきました。</li>
+<li>彼女は地元新聞に載った祖父の死亡記事を、涙を浮かべながら読みました。</li>
+<li>係員は、乗客をゲートに通す前にすべてのかばんを立ち止まって検査しました。</li>
+<li>彼らはもう6か月近く、新しい橋の設計に取り組んでいます。</li>
+<li>彼は窓際に1時間座り、ゲームの次の一手を静かにじっくり考えていました。</li>
+<li>ふたがきつく閉まりすぎていて、彼女は瓶を開けられませんでした。</li>
+<li>私たちはホテルのテラスで朝食を取りながら、湾全体を見渡しました。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>be at a standstill</li>
+<li>gloss over</li>
+<li>respiration</li>
+<li>catch on to</li>
+<li>obituary</li>
+<li>inspect</li>
+<li>work on</li>
+<li>ponder</li>
+<li>lid</li>
+<li>terrace</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>be at a standstill | 停止状態である,行き詰まっている</li>
+<li>gloss over | 〜を軽く扱う,ごまかす</li>
+<li>respiration | 呼吸</li>
+<li>catch on to | 〜に気づく,理解する</li>
+<li>obituary | 死亡記事</li>
+<li>inspect | 検査する</li>
+<li>work on | 〜に取り組む</li>
+<li>ponder | じっくり考える</li>
+<li>lid | ふた</li>
+<li>terrace | テラス,バルコニー</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
