@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-14 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-14" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-14</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-14", "questions": [{"target": "칫솔", "meaning_ja": "歯ブラシで歯を磨きました。", "sentence": "____로 이를 닦았어요.", "answer": "칫솔로 이를 닦았어요."}, {"target": "치약", "meaning_ja": "歯磨き粉を少しだけ絞り出しました。", "sentence": "____을 조금만 짰어요.", "answer": "치약을 조금만 짰어요."}, {"target": "비누", "meaning_ja": "石鹸で手を洗いました。", "sentence": "____로 손을 씻었어요.", "answer": "비누로 손을 씻었어요."}, {"target": "샴푸", "meaning_ja": "シャンプーで髪を洗いました。", "sentence": "____로 머리를 감았어요.", "answer": "샴푸로 머리를 감았어요."}, {"target": "수건", "meaning_ja": "タオルで顔を拭きました。", "sentence": "____으로 얼굴을 닦았어요.", "answer": "수건으로 얼굴을 닦았어요."}, {"target": "빗", "meaning_ja": "くしで髪をとかしました。", "sentence": "____으로 머리를 빗었어요.", "answer": "빗으로 머리를 빗었어요."}, {"target": "면도기", "meaning_ja": "ひげそりでひげを剃りました。", "sentence": "____로 수염을 깎았어요.", "answer": "면도기로 수염을 깎았어요."}, {"target": "화장지", "meaning_ja": "トイレットペーパーがすっかりなくなりました。", "sentence": "____가 다 떨어졌어요.", "answer": "화장지가 다 떨어졌어요."}, {"target": "드라이기", "meaning_ja": "ドライヤーで髪を乾かしました。", "sentence": "____로 머리를 말렸어요.", "answer": "드라이기로 머리를 말렸어요."}, {"target": "욕조", "meaning_ja": "浴槽にお湯を溜めました。", "sentence": "____에 따뜻한 물을 받았어요.", "answer": "욕조에 따뜻한 물을 받았어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

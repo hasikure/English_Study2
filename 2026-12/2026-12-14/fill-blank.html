@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-14 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-14" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-14</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>Drivers who v______ the speed limit near the school will be fined.</li>
+<li>After missing two weeks of class, she had to work hard to c____ __ ____ her classmates.</li>
+<li>Investors feared that the factory&#x27;s closure would spell d___ for the small town&#x27;s economy.</li>
+<li>Traffic on the highway began to c____ to a halt after the accident.</li>
+<li>The heat in the kitchen during dinner service was so i______ that two cooks had to take a break.</li>
+<li>I usually a____ ____ my sister&#x27;s opinions, but this time we disagreed completely.</li>
+<li>The patient&#x27;s fever went down b_ _______ over the course of the week.</li>
+<li>After years of drought, the once fertile valley had become b_____ and dry.</li>
+<li>She has always been k___ on learning new languages whenever she travels.</li>
+<li>The curtains began to f______ gently as the breeze came through the open window.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>スピード制限区域内で違反をするドライバーは罰金を科されます。</li>
+<li>二週間授業を休んだ後、彼女はクラスメートに追いつくために一生懸命勉強しなければなりませんでした。</li>
+<li>投資家たちは、工場の閉鎖がその小さな町の経済に破滅をもたらすのではないかと恐れていました。</li>
+<li>事故の後、高速道路の交通はのろのろとしか進まなくなりました。</li>
+<li>夕食の支度中、台所の暑さはとても強烈で、二人の料理人が休憩を取らなければなりませんでした。</li>
+<li>私はたいてい姉の意見に賛成しますが、今回は完全に意見が食い違いました。</li>
+<li>その患者の熱は一週間かけて徐々に下がっていきました。</li>
+<li>何年も干ばつが続いた後、かつて肥沃だったその谷はやせて乾いた土地になってしまいました。</li>
+<li>彼女は旅行するたびに、いつも新しい言語を学ぶことに熱心でした。</li>
+<li>開いた窓から風が入ってくると、カーテンが静かにひらひらと揺れ始めました。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>violate</li>
+<li>catch up with</li>
+<li>doom</li>
+<li>crawl</li>
+<li>intense</li>
+<li>agree with</li>
+<li>by degrees</li>
+<li>barren</li>
+<li>keen</li>
+<li>flutter</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>violate | (規則などを)破る,違反する</li>
+<li>catch up with | 〜に追いつく</li>
+<li>doom | 運命,破滅</li>
+<li>crawl | のろのろ進む</li>
+<li>intense | 強烈な</li>
+<li>agree with | 〜に賛成する</li>
+<li>by degrees | 徐々に</li>
+<li>barren | 不毛の,やせた</li>
+<li>keen | (keen onで)熱心な,大好きな</li>
+<li>flutter | ひらひら動く,ぱたぱたする</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
