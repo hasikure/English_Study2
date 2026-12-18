@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-18 Review</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-18" data-study-mode="review">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-18</div>
+    <h1>Review</h1>
+    <p class="review-note">スコアを付けた項目と、意味を書いた New Items だけが送信対象になります。入力途中の内容はこの端末に自動保存されます。</p>
+    <p class="review-note">わかる(receptive): 0 初見 / 1 少し / 2 だいたい / 3 かなり / 4 安定 ・ 使える(productive)も同じ目安</p>
+  </section>
+  <script type="application/json" id="review-data">{"date": "2026-12-18", "repo": "hasikure/Management", "titlePrefix": "[english-review]", "modes": [{"mode": "reading", "label": "Reading", "items": [{"id": 3929, "expression": "put on weight", "meaning": "体重が増える"}, {"id": 880, "expression": "filial", "meaning": "子としての,子にふさわしい"}, {"id": 4232, "expression": "commitment", "meaning": "傾倒、責任、約束"}, {"id": 995, "expression": "gorge", "meaning": "谷間,峡谷 / 通路をふさぐ物 / (胃の中の)食物 / 《古》のど,食道 / (…を)〈自分[の腹]〉‘に'詰め込む《+『on』(『with』)+『名』》 / …‘を'がつがつ食べる(飲みこむ) / (…を)がつがつ食べる《+『on』+『名』》"}, {"id": 3449, "expression": "have no idea", "meaning": "全く分からない"}, {"id": 2770, "expression": "ask after", "meaning": "〜の様子を尋ねる"}, {"id": 2179, "expression": "sonnet", "meaning": "ソネット,十四行詩(愛について歌う定型詩)"}]}, {"mode": "listening", "label": "Listening", "items": [{"id": 2300, "expression": "superb", "meaning": "見事な,すばらしい / 上質の / 豪華な / 壮麗な,堂々とした / 雄大な"}, {"id": 455, "expression": "consultant", "meaning": "専門的助言をする人,顧問,コンサルタント"}, {"id": 3508, "expression": "in compensation for", "meaning": "〜の補償として"}, {"id": 1510, "expression": "nightclub", "meaning": "ナイトクラブ"}, {"id": 4208, "expression": "within one’s means", "meaning": "収入の範囲内で"}]}, {"mode": "fill-blank", "label": "Fill in the Blank", "items": [{"id": 2567, "expression": "valentine", "meaning": "バレンタインカード(聖バレンタイデーに異性に送るカード) / 《しばしば Valentine》聖バレンタインデーに選ばれた恋人"}, {"id": 508, "expression": "crab", "meaning": "〈C〉カニ〈U〉カニの肉〈C〉巻き揚げ機・〈C〉《話》気むずかし屋 / = crab louse（毛ジラミ）"}, {"id": 1237, "expression": "involvement", "meaning": "〈U〉《...への》関与,かかわり合い《in, with ...》 / 〈U/C〉《...への》熱中,没頭《in, with ...》"}, {"id": 789, "expression": "evaluation", "meaning": "〈U〉(物・行為などの)評価 / (物の)見積り"}, {"id": 887, "expression": "fire brigade", "meaning": "#NAME?"}, {"id": 3943, "expression": "regard A as B", "meaning": "AをBとみなす"}, {"id": 632, "expression": "diplomat", "meaning": "〈C〉外交官 / 外交家, 駆け引きの上手な人"}, {"id": 1114, "expression": "imagery", "meaning": "《集合的に》像,心像 / (文学における)比喩(ひゆ)的表現"}, {"id": 2852, "expression": "be afraid of", "meaning": "〜を恐れている"}, {"id": 1377, "expression": "mass", "meaning": "〈C〉《…の》かたまり《of》 / 多数《の…》《of ...》 / 《the ~》大部分《の…》 / 〈U〉一般大衆 / 質量"}]}], "passwordSalt": "english-study-review-v1", "passwordHash": "caf3d7655f20284f82a86afdc11af9886c8eb38e13695882bafc32f77c9d72e9"}</script>
+  <div id="review-app"></div>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script src="../../assets/review.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

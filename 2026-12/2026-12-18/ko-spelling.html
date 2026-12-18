@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-18 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-18" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-18</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-18", "questions": [{"target": "인터넷", "meaning_ja": "インターネットでニュースを調べました。", "sentence": "____으로 뉴스를 찾아봤어요.", "answer": "인터넷으로 뉴스를 찾아봤어요."}, {"target": "이메일", "meaning_ja": "メールで書類を送りました。", "sentence": "____로 서류를 보냈어요.", "answer": "이메일로 서류를 보냈어요."}, {"target": "비밀번호", "meaning_ja": "パスワードを再設定しました。", "sentence": "____를 다시 설정했어요.", "answer": "비밀번호를 다시 설정했어요."}, {"target": "파일", "meaning_ja": "ファイルをもう一度開いてみました。", "sentence": "____을 다시 열어 봤어요.", "answer": "파일을 다시 열어 봤어요."}, {"target": "폴더", "meaning_ja": "新しいフォルダを一つ作りました。", "sentence": "새 ____를 하나 만들었어요.", "answer": "새 폴더를 하나 만들었어요."}, {"target": "프로그램", "meaning_ja": "新しいプログラムをインストールしました。", "sentence": "새 ____을 설치했어요.", "answer": "새 프로그램을 설치했어요."}, {"target": "다운로드", "meaning_ja": "写真をダウンロードしました。", "sentence": "사진을 ____ 받았어요.", "answer": "사진을 다운로드 받았어요."}, {"target": "업로드", "meaning_ja": "動画をアップロードしました。", "sentence": "동영상을 ____했어요.", "answer": "동영상을 업로드했어요."}, {"target": "와이파이", "meaning_ja": "Wi-Fiが繋がりませんでした。", "sentence": "____가 연결되지 않았어요.", "answer": "와이파이가 연결되지 않았어요."}, {"target": "홈페이지", "meaning_ja": "学校のホームページでお知らせを確認しました。", "sentence": "학교 ____에서 공지를 확인했어요.", "answer": "학교 홈페이지에서 공지를 확인했어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

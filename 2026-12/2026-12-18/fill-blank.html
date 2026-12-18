@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-18 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-18" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-18</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>Every February, he sends his wife a handmade v________ with a short poem inside.</li>
+<li>At the seaside market, we bought a bucket of fresh c___ to cook for dinner.</li>
+<li>The committee praised her active i__________ in organizing the charity event.</li>
+<li>The teacher&#x27;s e_________ of the essay included both strengths and weaknesses.</li>
+<li>When smoke filled the building, someone quickly called the f___ _______ for help.</li>
+<li>Historians r_____ this invention a_ one of the most important breakthroughs in modern medicine.</li>
+<li>After years of service overseas, she was promoted to become a senior d_______ at the embassy.</li>
+<li>The poem&#x27;s vivid i______ made readers feel as if they were standing in the storm themselves.</li>
+<li>Even as an adult, she still seems to b_ ______ __ the dark when camping alone.</li>
+<li>After the concert, a m___ of fans gathered outside hoping to see the singer.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>毎年2月、彼は妻に短い詩を添えた手作りのバレンタインカードを送ります。</li>
+<li>海辺の市場で、夕食に調理するための新鮮なカニをひとかご買いました。</li>
+<li>委員会は、彼女がチャリティーイベントの運営に積極的に関わったことを称賛しました。</li>
+<li>先生のそのエッセイへの評価には、長所と短所の両方が含まれていました。</li>
+<li>建物が煙でいっぱいになったとき、誰かがすぐに消防隊に助けを求めて電話しました。</li>
+<li>歴史家たちは、この発明を現代医学における最も重要な画期的発見の一つとみなしています。</li>
+<li>海外での長年の勤務を経て、彼女は大使館の上級外交官に昇進しました。</li>
+<li>その詩の生き生きとした比喩的表現のおかげで、読者はまるで自分自身が嵐の中に立っているかのように感じました。</li>
+<li>大人になった今でも、彼女はキャンプで一人になると暗闇を怖がるようです。</li>
+<li>コンサートの後、その歌手をひと目見ようと、大勢のファンが外に集まりました。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>valentine</li>
+<li>crab</li>
+<li>involvement</li>
+<li>evaluation</li>
+<li>fire brigade</li>
+<li>regard A as B</li>
+<li>diplomat</li>
+<li>imagery</li>
+<li>be afraid of</li>
+<li>mass</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>valentine | バレンタインカード</li>
+<li>crab | カニ(の身)</li>
+<li>involvement | 関与,かかわり</li>
+<li>evaluation | 評価</li>
+<li>fire brigade | 消防隊</li>
+<li>regard this invention as | 〜を…とみなす</li>
+<li>diplomat | 外交官</li>
+<li>imagery | (文学の)比喩的表現,心像</li>
+<li>be afraid of | 〜を恐れている</li>
+<li>mass | かたまり,多数</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
