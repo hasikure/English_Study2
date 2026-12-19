@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-19 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-19" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-19</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>He tried to walk quickly in the dark and almost s______ over a box on the floor.</li>
+<li>After three attempts, she finally m_____ __ finish the marathon.</li>
+<li>His explanation didn&#x27;t m___ _____ at all, so I asked him to repeat it.</li>
+<li>I r_____ we should leave now if we want to catch the early train.</li>
+<li>The committee rejected the proposal because the budget was i___________ for the project&#x27;s needs.</li>
+<li>The judges promised to t___ her years of experience ____ _____________ before deciding.</li>
+<li>The restaurant was fined for failing to meet basic h______ standards in its kitchen.</li>
+<li>Because of the heavy rain, the organizers decided to c___ ___ the outdoor concert.</li>
+<li>Even when it was difficult, she always tried to stay t_______ with her parents.</li>
+<li>His older brothers used to t____ him about his funny haircut when he was little.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>彼は暗闇の中を急いで歩こうとして、床の箱につまずきそうになりました。</li>
+<li>三度目の挑戦で、彼女はついにマラソンを完走することができました。</li>
+<li>彼の説明はまったく意味が通らなかったので、もう一度言ってもらうようお願いしました。</li>
+<li>早い電車に間に合わせたいなら、もう出発した方がいいと思います。</li>
+<li>委員会は、予算がそのプロジェクトの必要を満たすには不十分だという理由で提案を却下しました。</li>
+<li>審判団は、決定を下す前に彼女の長年の経験を考慮に入れると約束しました。</li>
+<li>そのレストランは、厨房で基本的な衛生基準を満たしていなかったとして罰金を科されました。</li>
+<li>大雨のため、主催者たちは屋外コンサートの中止を決めました。</li>
+<li>大変なときでも、彼女はいつも両親に対して正直でいようとしました。</li>
+<li>彼の兄たちは、小さい頃、彼の変な髪型についてよくからかっていました。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>stumble</li>
+<li>manage to do</li>
+<li>make sense</li>
+<li>reckon</li>
+<li>insufficient</li>
+<li>take ... into consideration</li>
+<li>hygiene</li>
+<li>call off</li>
+<li>truthful</li>
+<li>tease</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>stumble | つまずく</li>
+<li>managed to finish | なんとか完走した</li>
+<li>make sense | 意味をなす</li>
+<li>reckon | 〜だと思う</li>
+<li>insufficient | 不十分な</li>
+<li>take her years of experience into consideration | 〜を考慮に入れる</li>
+<li>hygiene | 衛生</li>
+<li>call off | 中止する</li>
+<li>truthful | 誠実な,正直な</li>
+<li>tease | からかう</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

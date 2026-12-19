@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-19 Review</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-19" data-study-mode="review">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-19</div>
+    <h1>Review</h1>
+    <p class="review-note">スコアを付けた項目と、意味を書いた New Items だけが送信対象になります。入力途中の内容はこの端末に自動保存されます。</p>
+    <p class="review-note">わかる(receptive): 0 初見 / 1 少し / 2 だいたい / 3 かなり / 4 安定 ・ 使える(productive)も同じ目安</p>
+  </section>
+  <script type="application/json" id="review-data">{"date": "2026-12-19", "repo": "hasikure/Management", "titlePrefix": "[english-review]", "modes": [{"mode": "reading", "label": "Reading", "items": [{"id": 2222, "expression": "stain", "meaning": "〈U〉〈C〉《...についた》しみ, 汚れ《on ...》 / 〈他〉《...で》を汚す, にしみをつける / 〈ガラス・木材・布など〉に着色する"}, {"id": 726, "expression": "educated", "meaning": "『教育』(『教養』)『のある』 / 知識(経験)に基づいた"}, {"id": 2642, "expression": "width", "meaning": "〈U〉〈C〉(幅の)『広さ』,幅,横 / 〈C〉一定の幅のもの(織物)"}, {"id": 3269, "expression": "each other", "meaning": "お互い"}, {"id": 2733, "expression": "and that", "meaning": "しかも／それも"}, {"id": 1775, "expression": "prehuman", "meaning": "人間以前の"}, {"id": 1157, "expression": "index", "meaning": "(本・雑誌などの)索引;図書目録  / 指し示すもの,印  / (計器などの)指針  / 指数・虜  / 《the I-》(カトック教会の)禁所目録  / 〈本など〉‘に'索引をつける  / 〈語など〉‘を'索引に載せる"}]}, {"mode": "listening", "label": "Listening", "items": [{"id": 3485, "expression": "in a show of", "meaning": "〜を示して"}, {"id": 562, "expression": "decay", "meaning": "〈自〉腐る, 朽ちる / 衰える / 〈他〉を腐らせる"}, {"id": 993, "expression": "goodwill", "meaning": "善意,親切;親善,友好  / (商店などの)信用,のれん,のれん料"}, {"id": 3347, "expression": "from now on", "meaning": "今後は"}, {"id": 2182, "expression": "sound", "meaning": "(物が) 傷んでいない / (心身が) 健全な,健康な / (財政的に) 安定した,堅実な / (論理・判断などが)的確な,もっともな / (睡眠が)深い"}]}, {"mode": "fill-blank", "label": "Fill in the Blank", "items": [{"id": 4308, "expression": "stumble", "meaning": "つまづく、しくじる"}, {"id": 3752, "expression": "manage to do", "meaning": "なんとか〜する"}, {"id": 3743, "expression": "make sense", "meaning": "意味をなす"}, {"id": 1895, "expression": "reckon", "meaning": "を数える,を計算する《up》 / …をみなす,を考える　guessと似てる / 数える,計算する / 《話》思う"}, {"id": 1206, "expression": "insufficient", "meaning": "不十分な"}, {"id": 4062, "expression": "take ... into consideration", "meaning": "...を考慮に入れる"}, {"id": 1096, "expression": "hygiene", "meaning": "〈U〉衛生, 衛生学, 衛生法 / 衛生状態, 清潔に保つこと"}, {"id": 3153, "expression": "call off", "meaning": "〜を中止する"}, {"id": 2458, "expression": "truthful", "meaning": "(人が)真実をいう,誠実な / (記述・説明などが)真実の,正確な(accurate)"}, {"id": 2342, "expression": "tease", "meaning": "〈他〉〈人・動物〉をいじめる,をからかう / 《米》(逆にくしを入れて)〈髪〉を逆立てる / 〈布〉に毛羽を立てる / (紡ぐため)〈羊毛など〉をすく"}]}], "passwordSalt": "english-study-review-v1", "passwordHash": "caf3d7655f20284f82a86afdc11af9886c8eb38e13695882bafc32f77c9d72e9"}</script>
+  <div id="review-app"></div>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script src="../../assets/review.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-19 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-19" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-19</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-19", "questions": [{"target": "반창고", "meaning_ja": "傷に絆創膏を貼りました。", "sentence": "상처에 ____를 붙였어요.", "answer": "상처에 반창고를 붙였어요."}, {"target": "체온계", "meaning_ja": "体温計で熱を測りました。", "sentence": "____로 열을 쟀어요.", "answer": "체온계로 열을 쟀어요."}, {"target": "소독약", "meaning_ja": "傷を消毒薬で消毒しました。", "sentence": "상처를 ____으로 소독했어요.", "answer": "상처를 소독약으로 소독했어요."}, {"target": "붕대", "meaning_ja": "けがした脚に包帯を巻きました。", "sentence": "다친 다리에 ____를 감았어요.", "answer": "다친 다리에 붕대를 감았어요."}, {"target": "알약", "meaning_ja": "食後に錠剤を2つ飲みました。", "sentence": "식후에 ____을 두 개 먹었어요.", "answer": "식후에 알약을 두 개 먹었어요."}, {"target": "파스", "meaning_ja": "肩に湿布を貼りました。", "sentence": "어깨에 ____를 붙였어요.", "answer": "어깨에 파스를 붙였어요."}, {"target": "마스크", "meaning_ja": "風邪をひいたのでマスクをつけました。", "sentence": "감기에 걸려서 ____를 썼어요.", "answer": "감기에 걸려서 마스크를 썼어요."}, {"target": "손소독제", "meaning_ja": "手指消毒剤で手を消毒しました。", "sentence": "____로 손을 소독했어요.", "answer": "손소독제로 손을 소독했어요."}, {"target": "체중계", "meaning_ja": "体重計に乗って体重を測りました。", "sentence": "____에 올라가서 몸무게를 쟀어요.", "answer": "체중계에 올라가서 몸무게를 쟀어요."}, {"target": "혈압계", "meaning_ja": "血圧計で血圧を測りました。", "sentence": "____로 혈압을 측정했어요.", "answer": "혈압계로 혈압을 측정했어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
