@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-23 Listening</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-23" data-study-mode="listening">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-23</div>
+    <h1>Listening</h1>
+
+  </section>
+  
+  <section class="audio-panel">
+    <strong>Audio</strong>
+        <div class="audio-item">
+      <audio controls preload="metadata" src="2026-12-23_listening.wav"></audio>
+    </div>
+  </section>
+
+  <article class="material material-content">
+<h1>Listening</h1>
+<h2>Script</h2>
+<p>Mr. Lee hurt his leg last month and could not use the stairs to his porch anymore. His son built him a small wooden ramp instead. Mr. Lee is usually the last person that would ask anyone for help, but this time he was convinced it was a good idea. His dog, Biscuit, looked mournful every day because he could not go for long walks like before. The vet told Mr. Lee to refrain from taking Biscuit on long walks until his leg healed completely. Mr. Lee missed their walks too, but he followed the advice. Every morning, Biscuit waited by the ramp, watching the street with sad eyes. After six weeks, Mr. Lee&#x27;s leg finally got better. On the first day they could walk again, Biscuit ran up and down the ramp so many times that Mr. Lee laughed out loud. The sad, mournful days were finally over.</p>
+<h2>Japanese Translation</h2>
+<p>リーさんは先月脚を痛めて、ポーチへの階段が使えなくなりました。息子さんが代わりに小さな木製のスロープ(ランプ)を作ってくれました。リーさんは普段、人に助けを求めるなんて一番考えにくいタイプの人でしたが、今回はそれが良い考えだと納得しました。彼の犬のビスケットは、以前のように長い散歩に行けないので、毎日悲しそうな様子でした。獣医は、脚が完全に治るまでビスケットを長い散歩に連れて行くのを控えるようにとリーさんに言いました。リーさんも散歩が恋しかったですが、そのアドバイスに従いました。毎朝、ビスケットはスロープのそばで待ちながら、悲しげな目で通りを眺めていました。6週間後、リーさんの脚はついに良くなりました。また一緒に歩けるようになった初日、ビスケットはスロープを何度も行ったり来たりして走り回ったので、リーさんは思わず笑ってしまいました。悲しく物悲しい日々は、ついに終わったのです。</p>
+<h2>Today&#x27;s Items</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Expression</th><th>日本語</th></tr></thead>
+<tbody>
+<tr><td>ramp</td><td>(病院・ガレージなどの)傾斜通路,ランプ</td></tr>
+<tr><td>convinced</td><td>確信(納得)している</td></tr>
+<tr><td>refrain from doing</td><td>〜するのを控える</td></tr>
+<tr><td>the last ... that ~</td><td>もっとも〜しそうにない…</td></tr>
+<tr><td>mournful</td><td>悲しみに沈んだ,悲嘆にくれた</td></tr>
+</tbody></table></div>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

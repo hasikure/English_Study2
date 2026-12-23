@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-23 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-23" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-23</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>She has always been happy to c___ ___ her elderly neighbor&#x27;s garden while he is away.</li>
+<li>With her calm personality, she seems to b_ ______ ___ a career in nursing.</li>
+<li>His o________ with collecting vintage watches started when he was just a teenager.</li>
+<li>The b________ remembered everyone&#x27;s favorite drink, even customers he hadn&#x27;t seen in years.</li>
+<li>He packed his bags h______ and almost forgot his passport at home.</li>
+<li>After the rain, we found a long w___ crawling across the sidewalk.</li>
+<li>When asked to help clean up after the party, everyone w________ stayed to lend a hand.</li>
+<li>The company hired a professional t_________ to help with the foreign client&#x27;s contract.</li>
+<li>The hotel offers extra pillows o_ _______ at no additional charge.</li>
+<li>The clown&#x27;s silly jokes never failed to a____ the children at the party.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>彼女は、隣に住む高齢の方が留守の間、いつも喜んでその方の庭の世話をしています。</li>
+<li>彼女の穏やかな性格からすると、看護の仕事に向いているようです。</li>
+<li>ヴィンテージ時計を集めることへの彼のこだわりは、ティーンエイジャーの頃に始まりました。</li>
+<li>そのバーテンダーは、何年も会っていない客の好きな飲み物まで覚えていました。</li>
+<li>彼は急いで荷物をまとめたせいで、家にパスポートを忘れそうになりました。</li>
+<li>雨の後、歩道を這っている長いミミズを見つけました。</li>
+<li>パーティーの後片付けを手伝うよう頼まれると、みんな喜んで残って手伝いました。</li>
+<li>その会社は、海外の顧客の契約書を手伝ってもらうためにプロの翻訳者を雇いました。</li>
+<li>そのホテルでは、追加料金なしで求めに応じて予備の枕を提供しています。</li>
+<li>その道化師のばかげたジョークは、パーティーにいた子どもたちをいつも楽しませました。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>care for</li>
+<li>be suited for [to]</li>
+<li>obsession</li>
+<li>bartender</li>
+<li>hastily</li>
+<li>worm</li>
+<li>willingly</li>
+<li>translator</li>
+<li>on request</li>
+<li>amuse</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>care for | 〜の世話をする</li>
+<li>be suited for | 〜に適している</li>
+<li>obsession | 強迫観念,こだわり</li>
+<li>bartender | バーテンダー</li>
+<li>hastily | 急いで</li>
+<li>worm | 虫,ミミズ</li>
+<li>willingly | 喜んで</li>
+<li>translator | 翻訳者</li>
+<li>on request | 求めに応じて</li>
+<li>amuse | 楽しませる</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

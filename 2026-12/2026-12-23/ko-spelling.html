@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-23 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-23" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-23</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-23", "questions": [{"target": "택배", "meaning_ja": "昨日注文した宅配便が届きました。", "sentence": "어제 주문한 ____가 도착했어요.", "answer": "어제 주문한 택배가 도착했어요."}, {"target": "소포", "meaning_ja": "小包を郵便局から送りました。", "sentence": "____를 우체국에서 보냈어요.", "answer": "소포를 우체국에서 보냈어요."}, {"target": "봉투", "meaning_ja": "手紙を封筒に入れました。", "sentence": "편지를 ____에 넣었어요.", "answer": "편지를 봉투에 넣었어요."}, {"target": "운송장", "meaning_ja": "箱に送り状を貼りました。", "sentence": "상자에 ____을 붙였어요.", "answer": "상자에 운송장을 붙였어요."}, {"target": "배송", "meaning_ja": "配送が1日遅れました。", "sentence": "____이 하루 늦어졌어요.", "answer": "배송이 하루 늦어졌어요."}, {"target": "수취인", "meaning_ja": "受取人の名前を正確に書きました。", "sentence": "____ 이름을 정확히 적었어요.", "answer": "수취인 이름을 정확히 적었어요."}, {"target": "발신인", "meaning_ja": "差出人の住所を書き忘れました。", "sentence": "____ 주소를 빠뜨렸어요.", "answer": "발신인 주소를 빠뜨렸어요."}, {"target": "등기", "meaning_ja": "大事な書類なので書留で送りました。", "sentence": "중요한 서류라서 ____로 보냈어요.", "answer": "중요한 서류라서 등기로 보냈어요."}, {"target": "우편함", "meaning_ja": "郵便受けに手紙がいっぱい溜まっていました。", "sentence": "____에 편지가 가득 쌓여 있었어요.", "answer": "우편함에 편지가 가득 쌓여 있었어요."}, {"target": "분실물", "meaning_ja": "忘れ物センターで財布を見つけました。", "sentence": "____ 센터에서 지갑을 찾았어요.", "answer": "분실물 센터에서 지갑을 찾았어요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

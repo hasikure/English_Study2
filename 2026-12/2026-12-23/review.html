@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-23 Review</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-23" data-study-mode="review">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-23</div>
+    <h1>Review</h1>
+    <p class="review-note">スコアを付けた項目と、意味を書いた New Items だけが送信対象になります。入力途中の内容はこの端末に自動保存されます。</p>
+    <p class="review-note">わかる(receptive): 0 初見 / 1 少し / 2 だいたい / 3 かなり / 4 安定 ・ 使える(productive)も同じ目安</p>
+  </section>
+  <script type="application/json" id="review-data">{"date": "2026-12-23", "repo": "hasikure/Management", "titlePrefix": "[english-review]", "modes": [{"mode": "reading", "label": "Reading", "items": [{"id": 1363, "expression": "malaria", "meaning": "(また『swamp fever』)マラリア / 《古》毒気"}, {"id": 1175, "expression": "inflammatory", "meaning": "炎症を起こす,炎症性の / 憤激させる,扇動的な"}, {"id": 719, "expression": "ecologically", "meaning": "生態学的に,生態学上は"}, {"id": 3764, "expression": "more or less", "meaning": "多かれ少なかれ／ほぼ"}, {"id": 1764, "expression": "precisely", "meaning": "正確に,ちょうど"}, {"id": 1695, "expression": "perspiration", "meaning": "汗 / 発汗[作用]"}, {"id": 3249, "expression": "do ... harm", "meaning": "...に害を与える"}]}, {"mode": "listening", "label": "Listening", "items": [{"id": 1877, "expression": "ramp", "meaning": "(病院・ガレージ・立体高速道路の出入口などの)傾斜通路,ランプ / (飛行機の)タラップ"}, {"id": 472, "expression": "convinced", "meaning": "確信(納得)している"}, {"id": 3941, "expression": "refrain from doing", "meaning": "〜するのを控える"}, {"id": 4090, "expression": "the last ... that ~", "meaning": "もっとも〜しそうにない…"}, {"id": 1464, "expression": "mournful", "meaning": "『悲しみに沈んだ』,悲嘆にくれた / 『痛ましい』,悲しい"}]}, {"mode": "fill-blank", "label": "Fill in the Blank", "items": [{"id": 3161, "expression": "care for", "meaning": "1 〜の世話をする"}, {"id": 3043, "expression": "be suited for [to]", "meaning": "〜に適している"}, {"id": 1543, "expression": "obsession", "meaning": "〈U〉(悪魔・妄想などが)つきまとうこと;(悪魔・妄想などに)つきまとわれること / 〈C〉(…についての)妄想,強迫観念《+『about』+『名』》"}, {"id": 179, "expression": "bartender", "meaning": "(通例男性の)バーテン"}, {"id": 1040, "expression": "hastily", "meaning": "『急いで』;あわてて"}, {"id": 2670, "expression": "worm", "meaning": "〈C〉(細長く柔らかい)『虫』(毛虫・うじ虫・ミミズ・回虫など) / 〈C〉(形・動きが)ミミズなどに似たもの,(いも虫状の)ねじのらせん / 〈C〉虫けらのような人間;哀れな(下劣な)人 / 《複数形で;単数扱い》寄生虫病"}, {"id": 2646, "expression": "willingly", "meaning": "喜んで / 快く / 自発的に"}, {"id": 2429, "expression": "translator", "meaning": "(特に専門の)翻訳者,翻訳家"}, {"id": 3828, "expression": "on request", "meaning": "求めに応じて"}, {"id": 80, "expression": "amuse", "meaning": "〈他〉《...で》を楽しませる《with,by》"}]}], "passwordSalt": "english-study-review-v1", "passwordHash": "caf3d7655f20284f82a86afdc11af9886c8eb38e13695882bafc32f77c9d72e9"}</script>
+  <div id="review-app"></div>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script src="../../assets/review.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
