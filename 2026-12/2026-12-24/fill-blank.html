@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-24 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-24" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-24</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>Paying your taxes on time is a legal o_________ for every citizen.</li>
+<li>The security guard is o_ ____ from midnight until six in the morning.</li>
+<li>He spent three years i_ ______ after being convicted of fraud.</li>
+<li>The old ship dropped its a_____ just outside the harbor entrance.</li>
+<li>Please remember to t___ ___ the lights before you leave the office.</li>
+<li>The defendant decided to p____ guilty in exchange for a lighter sentence.</li>
+<li>Judging by their new car and big house, they seem to b_ ____ ___.</li>
+<li>Most residents seem to b_ ___ the new recycling program.</li>
+<li>I happen to b_ __________ ____ the new manager from a previous job.</li>
+<li>Much of the region&#x27;s rice is grown in the fertile l______ near the river delta.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>税金を期限内に納めることは,すべての市民にとって法律上の義務です。</li>
+<li>その警備員は,真夜中から朝6時まで勤務についています。</li>
+<li>彼は詐欺で有罪判決を受けた後,3年間刑務所に入っていました。</li>
+<li>その古い船は,港の入り口のすぐ外でいかりを下ろしました。</li>
+<li>オフィスを出る前に,明かりを消すのを忘れないでください。</li>
+<li>被告人は,刑を軽くしてもらう代わりに有罪を認めることにしました。</li>
+<li>新しい車と大きな家を見る限り,彼らは裕福であるようです。</li>
+<li>ほとんどの住民は,新しいリサイクル制度に賛成しているようです。</li>
+<li>私はたまたま,以前の職場からその新しい部長を知っているのです。</li>
+<li>この地域の米の多くは,川の三角州近くの肥沃な低地で栽培されています。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>obligation</li>
+<li>on duty</li>
+<li>in prison</li>
+<li>anchor</li>
+<li>turn off</li>
+<li>plead</li>
+<li>be well off</li>
+<li>be for</li>
+<li>be acquainted with</li>
+<li>lowland</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>obligation | 義務</li>
+<li>on duty | 勤務時間で,当番で</li>
+<li>in prison | 刑務所に入って</li>
+<li>anchor | いかり</li>
+<li>turn off | (明かりなどを)消す</li>
+<li>plead | 懇願する/(有罪などを)申し立てる</li>
+<li>be well off | 裕福である</li>
+<li>be for | 〜に賛成である</li>
+<li>be acquainted with | 〜を知っている/〜と知り合いである</li>
+<li>lowland | 低地</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

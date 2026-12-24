@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-24 Review</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-24" data-study-mode="review">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-24</div>
+    <h1>Review</h1>
+    <p class="review-note">スコアを付けた項目と、意味を書いた New Items だけが送信対象になります。入力途中の内容はこの端末に自動保存されます。</p>
+    <p class="review-note">わかる(receptive): 0 初見 / 1 少し / 2 だいたい / 3 かなり / 4 安定 ・ 使える(productive)も同じ目安</p>
+  </section>
+  <script type="application/json" id="review-data">{"date": "2026-12-24", "repo": "hasikure/Management", "titlePrefix": "[english-review]", "modes": [{"mode": "reading", "label": "Reading", "items": [{"id": 2764, "expression": "as to", "meaning": "〜に関して"}, {"id": 2001, "expression": "risky", "meaning": "危険な,危ない  / =risque"}, {"id": 2298, "expression": "sulfur", "meaning": "イオウ(硫黄)(化学記号は S)"}, {"id": 3498, "expression": "in an effort to do", "meaning": "〜しようと努力して"}, {"id": 4041, "expression": "take a look at", "meaning": "〜を見る"}, {"id": 560, "expression": "debit card", "meaning": "デビットカード,即時決済カード"}, {"id": 2056, "expression": "scientifically", "meaning": "科学的に,学術的に"}]}, {"mode": "listening", "label": "Listening", "items": [{"id": 3631, "expression": "keep ... at a distance", "meaning": "...を遠ざけておく"}, {"id": 3530, "expression": "in memory of", "meaning": "〜を記念して／〜を追悼して"}, {"id": 3046, "expression": "be sure of", "meaning": "〜を確信している"}, {"id": 2696, "expression": "a couple of", "meaning": "2つの／2、3の"}, {"id": 406, "expression": "compensation", "meaning": "補償 / 賠償 / 報酬 / 弁償 / 償い"}]}, {"mode": "fill-blank", "label": "Fill in the Blank", "items": [{"id": 1540, "expression": "obligation", "meaning": "〈U〉(法律・社会・道徳上の) 義務 / 〈C〉恩義"}, {"id": 3818, "expression": "on duty", "meaning": "勤務時間で，当番で"}, {"id": 3551, "expression": "in prison", "meaning": "刑務所に入って"}, {"id": 83, "expression": "anchor", "meaning": "『いかり』(錨) / (いかりのような)固定装置 / 頼みの綱 / (またanchorman)リレーの最終走者(泳者),アンカー / 〈船〉'を'いかりで留める,停泊させる / (一般に)(…に)…'を'留める,固定する《+『名』+『to』+『名』》 / (…に)〈希望など〉'を'つなぐ《+『名』+『in』(『on』)+『名』》 / 〈船が〉いかりを降ろして停泊する;〈人が〉いかりを降ろして..."}, {"id": 4152, "expression": "turn off", "meaning": "（明かりなどを）消す"}, {"id": 1723, "expression": "plead", "meaning": "〈自〉懇願する / 《...を》弁護する《for ...》 / 《...に》抗弁する《against ...》 / 〈他〉を言い訳として述べる / を弁護する"}, {"id": 3074, "expression": "be well off", "meaning": "裕福である"}, {"id": 2950, "expression": "be for", "meaning": "〜に賛成である"}, {"id": 2847, "expression": "be acquainted with", "meaning": "〜を知っている／〜と知り合いである"}, {"id": 1349, "expression": "lowland", "meaning": "〈U〉〈C〉低地 / 《the Lowlands》スコットランド南東部の低地地方"}]}], "passwordSalt": "english-study-review-v1", "passwordHash": "caf3d7655f20284f82a86afdc11af9886c8eb38e13695882bafc32f77c9d72e9"}</script>
+  <div id="review-app"></div>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script src="../../assets/review.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

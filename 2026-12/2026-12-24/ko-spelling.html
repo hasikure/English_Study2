@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-24 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-24" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-24</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-24", "questions": [{"target": "헬스장", "meaning_ja": "一週間に3回ジムに通っています。", "sentence": "일주일에 세 번 ____에 다녀요.", "answer": "일주일에 세 번 헬스장에 다녀요."}, {"target": "운동화", "meaning_ja": "新しい運動靴を買いました。", "sentence": "새 ____를 샀어요.", "answer": "새 운동화를 샀어요."}, {"target": "덤벨", "meaning_ja": "軽いダンベルで腕の運動をしました。", "sentence": "가벼운 ____로 팔 운동을 했어요.", "answer": "가벼운 덤벨로 팔 운동을 했어요."}, {"target": "러닝머신", "meaning_ja": "ランニングマシンの上で30分走りました。", "sentence": "____ 위에서 삼십 분 뛰었어요.", "answer": "러닝머신 위에서 삼십 분 뛰었어요."}, {"target": "스트레칭", "meaning_ja": "運動前にストレッチをしっかりしました。", "sentence": "운동 전에 ____을 꼼꼼히 했어요.", "answer": "운동 전에 스트레칭을 꼼꼼히 했어요."}, {"target": "땀", "meaning_ja": "運動をしたら汗がたくさん出ました。", "sentence": "운동을 했더니 ____이 많이 났어요.", "answer": "운동을 했더니 땀이 많이 났어요."}, {"target": "근육", "meaning_ja": "こつこつ運動して筋肉が少しつきました。", "sentence": "꾸준히 운동해서 ____이 좀 붙었어요.", "answer": "꾸준히 운동해서 근육이 좀 붙었어요."}, {"target": "체육관", "meaning_ja": "雨が降ったので体育館でバスケをしました。", "sentence": "비가 와서 ____에서 농구를 했어요.", "answer": "비가 와서 체육관에서 농구를 했어요."}, {"target": "줄넘기", "meaning_ja": "子供たちが運動場で縄跳びをしています。", "sentence": "아이들이 운동장에서 ____를 하고 있어요.", "answer": "아이들이 운동장에서 줄넘기를 하고 있어요."}, {"target": "요가", "meaning_ja": "毎朝ヨガをしながら一日を始めます。", "sentence": "매일 아침 ____를 하면서 하루를 시작해요.", "answer": "매일 아침 요가를 하면서 하루를 시작해요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

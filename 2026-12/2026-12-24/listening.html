@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-24 Listening</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-24" data-study-mode="listening">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-24</div>
+    <h1>Listening</h1>
+
+  </section>
+  
+  <section class="audio-panel">
+    <strong>Audio</strong>
+        <div class="audio-item">
+      <audio controls preload="metadata" src="2026-12-24_listening.wav"></audio>
+    </div>
+  </section>
+
+  <article class="material material-content">
+<h1>Listening</h1>
+<h2>Script</h2>
+<p>Our town park had an old oak tree that fell down in a storm last month. The town decided to plant a new tree in memory of Mr. Carter, who took care of the park for thirty years before he retired. The new park keeper, Ms. Daley, wasn&#x27;t sure of the best way to protect the young tree from hungry squirrels. She wanted to keep the squirrels at a distance without hurting them. Ms. Daley asked for a couple of volunteers to help build a small fence around the tree. Three neighbors came to help on Saturday morning. They worked for two hours in the sun. Afterward, the town gave them a little compensation for their time, along with free coffee and sandwiches. Ms. Daley was grateful, and she said the new tree would remind everyone of Mr. Carter for many years to come.</p>
+<h2>Japanese Translation</h2>
+<p>私たちの町の公園には古いオークの木があったのですが,先月の嵐で倒れてしまいました。町は,引退前に30年間公園の手入れをしてくれたカーターさんを記念して,新しい木を植えることにしました。新しい公園管理人のデイリーさんは,お腹を空かせたリスから若い木を守る一番良い方法を確信していませんでした。彼女はリスを傷つけずに遠ざけておきたいと思っていました。デイリーさんは,木の周りに小さな柵を作るのを手伝ってくれるボランティアを2,3人募集しました。土曜日の朝,近所の人が3人手伝いに来てくれました。彼らは日なたで2時間作業しました。その後,町は彼らの時間に対して少しばかりの報酬を渡し,コーヒーとサンドイッチも無料で提供しました。デイリーさんは感謝し,この新しい木がこれから何年もカーターさんのことをみんなに思い出させてくれるだろうと言いました。</p>
+<h2>Today&#x27;s Items</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Expression</th><th>日本語</th></tr></thead>
+<tbody>
+<tr><td>keep ... at a distance</td><td>...を遠ざけておく</td></tr>
+<tr><td>in memory of</td><td>〜を記念して／〜を追悼して</td></tr>
+<tr><td>be sure of</td><td>〜を確信している</td></tr>
+<tr><td>a couple of</td><td>2つの／2、3の</td></tr>
+<tr><td>compensation</td><td>補償 / 賠償 / 報酬 / 弁償 / 償い</td></tr>
+</tbody></table></div>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
