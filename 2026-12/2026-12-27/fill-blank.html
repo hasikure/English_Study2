@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-27 Fill in the Blank</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-27" data-study-mode="fill-blank">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-27</div>
+    <h1>Fill in the Blank</h1>
+
+  </section>
+  
+  <article class="material material-content">
+<h1>Fill in the Blank</h1>
+<h2>Questions</h2>
+<ol>
+<li>The new food truck turned out to be surprisingly p_________ in its first year.</li>
+<li>The manager tried to b_ _____ ____ her team about the upcoming layoffs.</li>
+<li>This new software finally m___ my team&#x27;s _____ for better reporting tools.</li>
+<li>B_ ___, every restaurant must display its health inspection score near the entrance.</li>
+<li>She spoke up a_ ___ ____ __ upsetting her boss, because she believed the issue was too important to ignore.</li>
+<li>After the long drought, the once green field looked completely l_______.</li>
+<li>The professor&#x27;s lecture explored the m_______ of using animals in medical research.</li>
+<li>A single s____ from the campfire was enough to set the dry grass on fire.</li>
+<li>We arrived i_ ____ for the opening ceremony, just as the band started playing.</li>
+<li>I was n__ __ ___ surprised when the team won; they had practiced harder than anyone else.</li>
+</ol>
+<h2>Japanese Translation</h2>
+<ol>
+<li>その新しいフードトラックは,開業初年度に驚くほど利益が上がることがわかりました。</li>
+<li>マネージャーは,今後予定されているリストラについてチームに率直に伝えようとしました。</li>
+<li>この新しいソフトウェアは,ようやく私のチームのニーズを満たしています。</li>
+<li>法律により,すべてのレストランは入り口付近に衛生検査の評点を掲示しなければなりません。</li>
+<li>彼女は,上司を怒らせる危険を冒してでも,その問題は見過ごすには重要すぎると考え,声を上げました。</li>
+<li>長い干ばつの後,かつては緑豊かだったその畑は,すっかり生気を失って見えました。</li>
+<li>その教授の講義は,医学研究に動物を使うことの倫理(道徳性)について掘り下げるものでした。</li>
+<li>キャンプファイヤーから飛んだたった一つの火花だけで,乾いた草に火がつくには十分でした。</li>
+<li>私たちは開会式に間に合って到着し,ちょうどバンドが演奏を始めたところでした。</li>
+<li>チームが優勝しても,私は全然驚きませんでした。彼らは誰よりも一生懸命練習していましたから。</li>
+</ol>
+<h2>Word Bank</h2>
+<ol>
+<li>profitable</li>
+<li>be frank with</li>
+<li>meet one&#x27;s needs</li>
+<li>by law</li>
+<li>at the risk of</li>
+<li>lifeless</li>
+<li>morality</li>
+<li>spark</li>
+<li>in time (for)</li>
+<li>not at all</li>
+</ol>
+<h2>Answer</h2>
+<ol>
+<li>profitable | 利益の上がる</li>
+<li>be frank with | 〜に率直である</li>
+<li>meet my team&#x27;s needs | ニーズを満たす</li>
+<li>by law | 法律によって</li>
+<li>at the risk of upsetting | 〜の危険を冒して</li>
+<li>lifeless | 生気のない</li>
+<li>morality | 道徳,倫理</li>
+<li>spark | 火花</li>
+<li>in time | 間に合って</li>
+<li>not at all | 全然〜ない</li>
+</ol>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>

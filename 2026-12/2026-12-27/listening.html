@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-27 Listening</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-27" data-study-mode="listening">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+    <a href="review.html">Review</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-27</div>
+    <h1>Listening</h1>
+
+  </section>
+  
+  <section class="audio-panel">
+    <strong>Audio</strong>
+        <div class="audio-item">
+      <audio controls preload="metadata" src="2026-12-27_listening.wav"></audio>
+    </div>
+  </section>
+
+  <article class="material material-content">
+<h1>Listening</h1>
+<h2>Script</h2>
+<p>My daughter came home from school feeling a little moody yesterday. She had failed a vocabulary quiz about collocation, which is just a fancy word for word pairs that usually go together, like &quot;heavy rain&quot; or &quot;make a decision.&quot; She sat by the window and watched the heavy rain outside, still upset about her quiz. After an hour, the rain finally stopped. A bright rainbow appeared over our backyard. Our neighbor&#x27;s beagle ran outside and barked at it, which made my daughter laugh for the first time all day. She put on her yellow raincoat to go look closer, and the bright yellow color really stood out against the grey sky. We stood together under the rainbow for a few minutes. By the time we went back inside, she had forgotten all about her bad quiz score.</p>
+<h2>Japanese Translation</h2>
+<p>娘は昨日,学校から少し不機嫌な様子で帰ってきました。コロケーション(連語)についての語彙テストに失敗したからです。コロケーションというのは,「heavy rain(激しい雨)」や「make a decision(決定をする)」のように,よく一緒に使われる単語の組み合わせを指す,ちょっと小難しい言葉です。娘は窓際に座って,外の激しい雨を眺めながら,まだテストのことで落ち込んでいました。1時間後,ようやく雨がやみました。裏庭に鮮やかな虹がかかりました。お隣のビーグル犬が外に飛び出して虹に向かって吠え,それを見て娘はその日初めて笑いました。娘は黄色いレインコートを着てもっと近くで見に行きましたが,その鮮やかな黄色がどんよりした空を背景にとても目立っていました。私たちはしばらく一緒に虹の下に立っていました。家に戻る頃には,娘はテストの悪い点数のことなどすっかり忘れていました。</p>
+<h2>Today&#x27;s Items</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Expression</th><th>日本語</th></tr></thead>
+<tbody>
+<tr><td>rainbow</td><td>虹</td></tr>
+<tr><td>collocation</td><td>連語(ある語の他の語との結びつき方)</td></tr>
+<tr><td>moody</td><td>気分が変わりやすい／不機嫌な</td></tr>
+<tr><td>stand out</td><td>目立つ</td></tr>
+<tr><td>beagle</td><td>ビーグル犬</td></tr>
+</tbody></table></div>
+  </article>
+</main>
+
+<script src="../../assets/study-marks.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
