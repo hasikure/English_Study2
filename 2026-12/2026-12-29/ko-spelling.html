@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-29 Korean Spelling</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=20261130-study-desk">
+</head>
+<body>
+<header class="desk-header"><strong lang="en">English Study</strong><a href="../../index.html">学習デスク</a></header>
+
+<main class="shell" data-study-date="2026-12-29" data-study-mode="ko-spelling">
+  <nav class="topbar">
+    <a href="../../archive.html">過去の教材一覧</a>
+    <a href="index.html">この日の演習</a>
+  </nav>
+  <section class="hero">
+    <div class="kicker">2026-12-29</div>
+    <h1>Korean Spelling</h1>
+    <p class="review-note">空欄に入る韓国語の単語を入力欄につづり、「答えを見る」で自己採点できます。入力はこの端末に保存されます。</p>
+  </section>
+  <script type="application/json" id="korean-spell-data">{"date": "2026-12-29", "questions": [{"target": "화분", "meaning_ja": "ベランダに植木鉢を並べました。", "sentence": "베란다에 ____을 늘어놓았어요.", "answer": "베란다에 화분을 늘어놓았어요."}, {"target": "씨앗", "meaning_ja": "春に花の種をまきました。", "sentence": "봄에 꽃 ____을 심었어요.", "answer": "봄에 꽃 씨앗을 심었어요."}, {"target": "모종", "meaning_ja": "市場でトマトの苗を買いました。", "sentence": "시장에서 토마토 ____을 샀어요.", "answer": "시장에서 토마토 모종을 샀어요."}, {"target": "비료", "meaning_ja": "植物に肥料をあげました。", "sentence": "식물에 ____를 줬어요.", "answer": "식물에 비료를 줬어요."}, {"target": "물뿌리개", "meaning_ja": "じょうろで花に水をやりました。", "sentence": "____로 꽃에 물을 줬어요.", "answer": "물뿌리개로 꽃에 물을 줬어요."}, {"target": "잡초", "meaning_ja": "庭の雑草を抜きました。", "sentence": "마당의 ____를 뽑았어요.", "answer": "마당의 잡초를 뽑았어요."}, {"target": "꽃삽", "meaning_ja": "小さな園芸用スコップで土を掘りました。", "sentence": "작은 ____으로 흙을 팠어요.", "answer": "작은 꽃삽으로 흙을 팠어요."}, {"target": "온실", "meaning_ja": "温室の中は暖かくて花がよく育ちます。", "sentence": "____ 안은 따뜻해서 꽃이 잘 자라요.", "answer": "온실 안은 따뜻해서 꽃이 잘 자라요."}, {"target": "텃밭", "meaning_ja": "週末には家庭菜園で野菜を育てています。", "sentence": "주말에는 ____에서 채소를 키워요.", "answer": "주말에는 텃밭에서 채소를 키워요."}, {"target": "가지치기", "meaning_ja": "秋になったら木の剪定をするつもりです。", "sentence": "가을이 되면 나무 ____를 할 거예요.", "answer": "가을이 되면 나무 가지치기를 할 거예요."}]}</script>
+  <div id="korean-spell-app"></div>
+</main>
+
+<script src="../../assets/korean-spell.js?v=20261130-study-desk"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const collapsible = new Set(["answer", "ideal version", "japanese translation", "日本語訳", "和訳"]);
+  document.querySelectorAll(".material-content h2").forEach((heading) => {
+    const key = heading.textContent.trim().toLowerCase();
+    if (!collapsible.has(key)) return;
+    const details = document.createElement("details");
+    details.className = "reveal";
+    const summary = document.createElement("summary");
+    summary.textContent = heading.textContent;
+    const first = heading.nextSibling;
+    heading.replaceWith(details);
+    details.appendChild(summary);
+    let node = first;
+    while (node && !(node.nodeType === 1 && /^H[12]$/.test(node.tagName))) {
+      const next = node.nextSibling;
+      details.appendChild(node);
+      node = next;
+    }
+  });
+});
+</script>
+</body>
+</html>
